@@ -1,408 +1,139 @@
 {
-  "greeting": "早安！今天市場多空交織，台股守住3萬9千點，來看看今天的重點！",
+  "greeting": "早安！早晨微涼，今天我們一起掌握關鍵財經脈動。",
   "taiwan_stocks": {
     "night_futures_note": "今日無夜盤資料，建議至台灣期貨交易所官網查看",
-    "top_volume_note": "成交量最大個股為主動中信台灣收益，成交量達6.27億股。",
-    "hot_sector_note": "盤面表現最熱類股為電子類兩倍槓桿指數，漲幅達1.4%。",
-    "news": [
-      {
-        "title": "〈台股開盤〉台積電扮演撐盤神山 領台股盤中一度漲逾300點收復10日線 - 鉅亨網",
-        "summary": "台積電發揮撐盤神山角色，帶動台股盤中一度大漲逾300點並收復10日線。",
-        "source": "鉅亨網-台股個股",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFZEQ4S1NiNUJUcHFzc1NjaGJYVUJwTEFnS3NtWmkxYnZzUHdYcm9FakpHdnkxMVFsaDhZaFVOMG1aWm5kNVBIWkV0LVJ5NXM?oc=5",
-        "published_date": "2026-11-27"
-      },
-      {
-        "title": "〈台股盤後〉尾盤強拉197點由黑翻紅 收漲156點守3萬9 PCB、光通訊股走弱 - 鉅亨網",
-        "summary": "台股尾盤急拉翻紅收漲156點，力守3萬9千點大關，但PCB與光通訊族群表現較弱。",
-        "source": "鉅亨網-台股個股",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qUG5ldmVpZERfazA0bm1rYm16enJ6aDFzT0RTeFJvS0dCSFpxb0otS1VSdS1mUXhVbXhXUjFpa0IwNm5aU1p2bWhiSjZ6VW8?oc=5",
-        "published_date": "2026-11-27"
-      },
-      {
-        "title": "11/27 🚀【SpaceX太空衛星點火！台股波動縮小，下一波主流在哪裡？】 - 鉅亨號",
-        "summary": "SpaceX太空衛星題材點火，帶動相關概念股表現，市場關注下一波主流動向。",
-        "source": "鉅亨網-台股個股",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE56Z3NyLTBmOXRTNExrUDk4V1J5VllReWYwVG84YTdnQXNjalgxMlQ2THI4TlVvTDRGb1Eyb0w5ZE0ydktUMzdtOA?oc=5",
-        "published_date": "2026-11-27"
-      },
-      {
-        "title": "瑞儀:公告本公司於高雄前鎮科技產業園區「先進技術研發中心」新建工程發包案(補充公告) - 鉅亨網",
-        "summary": "瑞儀公告高雄前鎮科技產業園區先進技術研發中心新建工程發包進度。",
-        "source": "鉅亨網-科技產業",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Yb0VzOFUtYW0tQnZaNklITDluZTdKNUJHWkF2MHAtVFViOC1hdW1acjBBamlMUHV3ckc1dEVveVlybmxjRG5PT0FEdG93V1RxWlRJ?oc=5",
-        "published_date": "2026-11-27"
-      },
-      {
-        "title": "瑞儀:公告本公司高雄前鎮科技產業園區「先進技術研發中心」一年內累積金額達五億元以上(補充公告) - 鉅亨網",
-        "summary": "瑞儀高雄先進技術研發中心新建工程相關累積金額達五億元以上。",
-        "source": "鉅亨網-科技產業",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1pdjhFSy1BLV9kaGNydlBoekstalc4YlREbDVDMG1kb0FzZ2RtVURpN3Nwdy1mVzluYllGQ0VUMk9MZmEzVnVzYnBKcTlMUWM?oc=5",
-        "published_date": "2026-11-27"
-      },
-      {
-        "title": "瑞儀:公告本公司於高雄前鎮科技產業園區「先進技術研發中心」新建工程發包案(補充公告) - 鉅亨網",
-        "summary": "瑞儀持續推進高雄前鎮科技產業園區先進技術研發中心之新建工程發包案。",
-        "source": "鉅亨網-科技產業",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBoSjlwQUpwQVBxSVM2YjFYRnY4bWI2YmwxWkV4WF9iR3o3Y1FQdkN6RS1aZW9KMGtMRVFHUFl4TTZheDVwXzdqSTJ3T2pZZFE?oc=5",
-        "published_date": "2026-11-27"
-      },
-      {
-        "title": "從矽谷到矽島！國泰投信攜手大和證券拆解台韓AI地圖，主動投資迎結構性超級循環 - 鉅亨網",
-        "summary": "法人指出台韓AI地圖迎來結構性超級循環，主動投資備受關注。",
-        "source": "鉅亨網-科技產業",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAtLXQ2Um9lQkQ4dUhlaTNtVmg4VzRsQ3Z1TEtPQ0EtUHdGSEtWUlBscW9BR09wN0h0QUU4MFdtRHNubkRWajRMSUVwSGh0bFk?oc=5",
-        "published_date": "2026-11-27"
-      },
-      {
-        "title": "供應鏈洗牌！星展揭台灣企業結算現況：81%已用人民幣、AI成控管利器 - 鉅亨網",
-        "summary": "星展銀行調查顯示，多數台灣企業已採用人民幣結算，且AI成為供應鏈控管利器。",
-        "source": "鉅亨網-科技產業",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBLaGlBc0xKaFdLMDdVRm9FUWNJV0JSUGxpd0xGajAzUkxEb0lSQUEtWDVOOVRYSXJLbUFrekJXOUxWMllOVkhQUTBLRQ?oc=5",
-        "published_date": "2026-11-27"
-      },
-      {
-        "title": "供應鏈洗牌！星展揭台灣企業結算現況：81%已用人民幣、AI成控管利器 - 鉅亨網",
-        "summary": "星展揭露台灣企業供應鏈現況，81%使用人民幣結算並導入AI控管風險。",
-        "source": "鉅亨網-科技產業",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41TlRKN05yY09sbElvLXViYnVjVFIyNkNWdWFHSFVQM1NHN29scHc2YlpudWZaQWpJdHZVcXNQRVl6STNzY2xncGRhRTI0Wnc?oc=5",
-        "published_date": "2026-11-27"
-      },
-      {
-        "title": "非紅供應鏈發威！國發會：高階製造回流明顯 資通訊海外生產自9成跌至7成 - 鉅亨網",
-        "summary": "非紅供應鏈發威促使高階製造回流，資通訊海外生產比重明顯下降。",
-        "source": "鉅亨網-科技產業",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9RSVNoZG1qSklrb3dSdmRhYVVFNjlfU05LclRhUE5GY2ZBbGZ3ZDhXemdjcEJRTS1BNUFFQ0RjZTh3WldwejE3T09IOA?oc=5",
-        "published_date": "2026-11-27"
-      }
-    ]
+    "top_volume_note": "成交量最大的是主動中信台灣收益，成交量突破6.27億股。",
+    "hot_sector_note": "電子類兩倍槓桿指數表現最熱，漲幅達1.4%。",
+    "news": []
   },
   "us_stocks": {
-    "market_summary": "美股感恩節前後AI買盤回流，主要指數走揚，標普500力拚4月以來最佳單週表現。",
-    "tsm_adr_note": "美銀看好台積電美國擴廠布局，重申買進評等並給予高目標價。",
-    "news": [
-      {
-        "title": "再拋天文數字願景！馬斯克：SpaceX成功將值全球GDP的100萬倍 - 鉅亨網",
-        "summary": "馬斯克再次拋出宏大願景，稱SpaceX成功後價值將達全球GDP百萬倍。",
-        "source": "鉅亨網-美股個股",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ubkxiQWV1MkgtTWlTdWc5ZGRGOG1FR1hFWFRBWldXNnVXcEFSdTlhc1k0czlJSHJ0c3ZyOFpEMkxiVUZYQ3gxNjhMSTJDbkE?oc=5",
-        "published_date": "2026-11-27"
-      },
-      {
-        "title": "台積電擬在美布局第二座先進晶圓廠！美銀重申買進、目標價3260、隱含漲幅逾5成 - 鉅亨網",
-        "summary": "美銀重申台積電買進評等，看好其美國第二座先進晶圓廠布局，隱含漲幅吸引人。",
-        "source": "鉅亨網-美股個股",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlWVNoYjRPeC12eldqUGJHVlB0ODZwaWV1VUt4RUtDOXJnS0M4d3NtQ0pzMmxPREt1dGtndWUxbldJLXI0WHRSWXJ0QVQ1a1k?oc=5",
-        "published_date": "2026-11-27"
-      },
-      {
-        "title": "不是賣鏟人是地基！ASML執行長：AI資料中心取決於我司擴產速度 用「代差槓桿」綁住陸半導體 - 鉅亨網",
-        "summary": "ASML執行長強調AI資料中心高度依賴其擴產速度，並透過技術代差鞏固市場地位。",
-        "source": "鉅亨網-美股個股",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBxUHNDRkY3RnBTNVlIejl2Ukd3X2ZDWDEwYjBIYXVBOWJzeGpWUUF2R3RYYnhOOEtsZG9MRXd3OVNzYjE3QURwSnN3bnpxY1U?oc=5",
-        "published_date": "2026-11-27"
-      },
-      {
-        "title": "馬斯克預言：Optimus機器人18個月內包辦家務 人人會想買一至兩台 - 鉅亨網",
-        "summary": "馬斯克預言人形機器人Optimus將在18個月內普及包辦家務。",
-        "source": "鉅亨網-美股個股",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE90ejFHSHh3NDhBYXFDVHpZdmg3bTh4cnN1aWZvSWdSRWN2Ym5JZlFZV0k2TzVGLVlzb1RnekstaGRtNmxmczhieFR2TEkwQXc?oc=5",
-        "published_date": "2026-11-27"
-      },
-      {
-        "title": "美股盤前／那斯達克100期貨漲近3%輝達、超微領軍AI股反彈 - 鉅亨網",
-        "summary": "美股盤前那斯達克100期貨漲近3%，由輝達與超微等AI股領軍反彈。",
-        "source": "鉅亨網-美股個股",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DQ1U2cG9HY3ByWnhiS25BNWpha2libThfNnQyenVHUlJVcXBVS1dMckl2c2JRYU1vSDEwV2JRcUdsQThtMmZwNGZpZU5wVGM?oc=5",
-        "published_date": "2026-11-27"
-      },
-      {
-        "title": "不只是車廠 特斯拉獲利能力優於同業 估值指標遠甩通用與法拉利 - 鉅亨網",
-        "summary": "特斯拉展現優於同業的獲利能力，估值指標領先傳統車廠與超跑品牌。",
-        "source": "鉅亨網-美股個股",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ELWlxWGRzM25ZSGFBME5zaUdKbktYRlBBbXBKbzJMYTVrNVFOdGZVSFNCYVNCUmxjLVFWNW4zWnpIVlh0cGZaWlpzanVtdDA?oc=5",
-        "published_date": "2026-11-27"
-      },
-      {
-        "title": "輝達AI帝國非單打獨鬥！美股新ETF瞄準非美半導體供應鏈 - 鉅亨網",
-        "summary": "美股推出新ETF瞄準非美半導體供應鏈，凸顯輝達生態系非單打獨鬥。",
-        "source": "鉅亨網-美股個股",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oaVhDX2F0RnBmT1BwUURXZ0xjdDFfWTVSalhHaDBEOVd2Vks2cGpVbDNlM0o5MTFrZW5uV3ZrNmhOWU1vNmk3UXYzV2RJaWM?oc=5",
-        "published_date": "2026-11-27"
-      },
-      {
-        "title": "砍單潮+消費端降規格！NAND需求遭雙殺 2027年首季合約價轉跌0-5% 現貨已跌逾兩成 - 鉅亨網",
-        "summary": "NAND快閃記憶體面臨砍單與降規雙殺，預期2027年首季合約價將轉跌。",
-        "source": "鉅亨網-美股個股",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5RSnItQmdidDVnaVdPeTlDbUJROTRCbU42MW8yOFdGSk5tcnBoelA5Nm1LRGZtMzRHNl9lZDBIMmlYRDh3c0N1WVFaSVd5RXM?oc=5",
-        "published_date": "2026-11-27"
-      },
-      {
-        "title": "關稅恐跳至25%！美點名韓光州-全羅半導體聚落 三星、海力士擴產踩雷 - 鉅亨網",
-        "summary": "美國關稅可能調高至25%，韓國半導體聚落擴產計畫面臨政策變數。",
-        "source": "鉅亨網-美股個股",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56Rm03dnlPUTFYdmM3QmVMckZZdWZzOHYzV05GY2UwRFh3NVZjLVhYTUYxclA1VTdvRjZERzVOMjI4MTEyWlduSGRJVEh3OGM?oc=5",
-        "published_date": "2026-11-27"
-      },
-      {
-        "title": "美股盤前普漲，AI交易拋售暫緩，英偉達漲超4% - 鉅亨網",
-        "summary": "美股盤前普漲，AI交易拋售潮暫緩，輝達股價強勢反彈超4%。",
-        "source": "鉅亨網-美股個股",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5pWmdOazMtckhUZzZfSjVvZ29XU1V6and6a0JLeGRPQkMtQWFwbG5uU3VQbzBYRmNNT2t4dzRDQVZrSTA3dTBYbmlhZlE4bE0?oc=5",
-        "published_date": "2026-11-27"
-      }
-    ]
+    "market_summary": "美股近期延續強勢，標普單週展現亮眼漲幅後，正準備迎接非農就業報告與國會聽證會等關鍵考驗。",
+    "tsm_adr_note": "美股ADR相關個股近期隨大盤震盪，關注後續科技類股走勢。",
+    "news": []
   },
   "macro": [
     {
-      "title": "〈第一金法說〉央行年底升息？一銀估台灣按兵不動 惟Fed明年Q1前有望升息2次 - 鉅亨網",
-      "summary": "一銀預估台灣央行年底將按兵不動，但美國聯準會明年第1季前仍可能升息。",
+      "title": "本週操盤筆記：美國非農就業報告、黃仁勳聽證會、邁威爾財報 - 鉅亨網",
+      "summary": "本週市場焦點包含美國非農就業報告、黃仁勳聽證會及邁威爾財報，牽動整體資金走向。",
       "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHZU1mbG54bzNTdXJCWlZZNTZUOTMyZlhOVXZoLWVtODQ0VXpXaWNqdlVzOEhLOGEyd0JMMlBIY05ZcXNDd2tTSFJ1cw?oc=5",
-      "published_date": "2026-11-27"
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41T2NpR2hqWnNyT2lLeDFqQ2tDTm5zazNwalh1WVRIVlZWckdzTWtiVzRzLW5PWi1rb0w0cWpBNlNsSmFDbnA3Y2JPTHp0X1E?oc=5",
+      "published_date": "2026-11-29"
     },
     {
-      "title": "東京11月核心CPI微幅低於預期 日本央行12月升息機率仍高 - 鉅亨網",
-      "summary": "東京11月核心CPI微幅低於預期，但日本央行12月升息機率依然偏高。",
+      "title": "台股大怒神後進入築底期 緊盯MSCI、非農、外資動向三大關鍵 - 鉅亨網",
+      "summary": "台股在經歷劇烈震盪後進入築底期，投資人需密切關注MSCI調整、非農數據與外資動向。",
       "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5VeHo2aDBuOTRuTWlaVy1NS0QtTDE1UVlEUktRQWZhekwyU2tfRFU1MDROc2NfTU1nZ253Yk9NUjdUbXhfWTBsN0twQQ?oc=5",
-      "published_date": "2026-11-27"
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5fMzJ4dGNHbTEzVEdlMEtyYlVwSjRSSnV0YlNzV3JsUXF5UGRXWnBhd1JhZ0JQS0VST2R2M000RlQzejBZNWpTUldVZkVscjg?oc=5",
+      "published_date": "2026-11-29"
     },
     {
-      "title": "科技股重挫難阻鷹派步伐：聯準會12月升息25個基點幾乎板上釘釘 - 鉅亨網",
-      "summary": "儘管科技股重挫，但通膨與經濟數據支撐聯準會12月升息25個基點的預期。",
+      "title": "全球大救市，獨缺聯準會 - 鉅亨號",
+      "summary": "全球央行陸續採取救市措施，但聯準會的動向依舊保持觀望與獨立性。",
       "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwTUpwdVJnbzdORno1Z21RTnByTUg4MjAyaXV3cjNYMlh2dzNUbFo0QlZQaE95TWFRVWNrVEJrVHJ4YXdRMVdORmFwQQ?oc=5",
-      "published_date": "2026-11-27"
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE03VmhxQjFYRzk1eHFjUngwTGdxZDJoRjdZTXVNc2xLOEN5ZjVVQ3hJQlZfOUZhc0dKb0N4RVlnNHFYSUtDMUlxQw?oc=5",
+      "published_date": "2026-11-29"
     },
     {
-      "title": "寶得利:公告本公司總經理異動 - 鉅亨網",
-      "summary": "寶得利公告公司總經理異動。",
+      "title": "聯準會升息，傳來變數！ - 鉅亨號",
+      "summary": "近期市場對於聯準會未來的升息路徑再度產生變數，增加總經不確定性。",
       "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBKQkdNU0NacjIzbTZ4cG55MVJGeEtkbzVZS1RoUTFxNWRoVURlYk9KRG4yUk5obXExVHdtOUdnMHRiT1JZdjBiWWNkS0lubjA?oc=5",
-      "published_date": "2026-11-27"
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE11ZS1JMFNTU1RJM1BzdmE2dlZUdTg4a1JNdEdNVTVBMlJKdG9pVkZ6TVRTNTdISkpaVTZlNjExYWNCdE5IQWZzWQ?oc=5",
+      "published_date": "2026-11-29"
     },
     {
-      "title": "普生:公告本公司新任財務暨營運副總經理 - 鉅亨網",
-      "summary": "普生公告新任財務暨營運副總經理人選。",
+      "title": "拉脫維亞央行反對比特幣儲備計劃，對代幣化持謹慎態度 - 鉅亨網",
+      "summary": "拉脫維亞央行公開表態反對比特幣國家儲備計劃，對數位資產代幣化持保守態度。",
       "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JMGZDcDJpUS1iWEJCWlNhREl4eWZtYndhMXNoa3dRaVU5UGNIZERnSENjSUZQTkppVUswR3pCSUNwZERhQkJKeWw5dVdiUDg?oc=5",
-      "published_date": "2026-11-27"
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qWWt2UE1tYmZmclRqREZ2SDl4WVFnc1lQbENDNVJfYW80RUlVc0Z1eWtGaEJTQzBQSEJiVXRObkdjMm15eV9HdnIzcFhtRm9nY29B?oc=5",
+      "published_date": "2026-11-29"
     },
     {
-      "title": "分析：歐洲央行新任行長或推動歐洲央行採取更主動政策 - 鉅亨網",
-      "summary": "分析指出歐洲央行新任行長未來可能推動更為主動的貨幣政策。",
+      "title": "拉脫維亞央行反對比特幣儲備計劃，對代幣化持謹慎態度 - 鉅亨網",
+      "summary": "拉脫維亞央行重申反對比特幣儲備的立場，並對金融市場代幣化保持高度謹慎。",
       "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBWNjFBZmlVZGtnMUlranIteml5MWgxbTVCZG1ZUnJtRkhONlQ2cUltNklRUEFXT3UzNHI3b2tMWDB4NG1HMXJ1aFJsNF9USlU?oc=5",
-      "published_date": "2026-11-27"
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HUF9YSzQ3SndVUnRlWVhxckhSX3BDQU83VGpobFBUb2pMa3paa2ZaRUxSdElUVkFRTGdRRm94VDF1cEt2b0ZoY0t5WjZuNnc?oc=5",
+      "published_date": "2026-11-29"
     },
     {
-      "title": "巨鎧精密-創:公告本公司財務副總經理、財務暨會計主管及公司治理主管異動案 - 鉅亨網",
-      "summary": "巨鎧精密-創公告財務副總經理及治理主管等高階主管異動。",
+      "title": "聯準會這次開會，少了哪一份關鍵報告？ - 鉅亨號",
+      "summary": "探討聯準會本次決策會議中，市場缺少了哪一份關鍵經濟報告的參考依據。",
       "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAtRnRDaS1jNUJCbjFUNWx0UXhmTFA3QnRrOUJZc1VXM2xER1NBVmdIbEk4cXVWZUFXMDQ4YkxNcGM2WkVEOS1rM0NqWVo2RzA?oc=5",
-      "published_date": "2026-11-27"
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1fTzBvUGVHYkx6Z25XV3FYbFZtUmxHOXdOQ2FmUUVCWll5VDVVYTgxWEp3aHI2UTNzWlBCdUxQQjQ3RHNyMFBldg?oc=5",
+      "published_date": "2026-11-29"
     },
     {
-      "title": "歐元區領袖支持德科斯接掌歐洲央行仍待正式任命 - 鉅亨網",
-      "summary": "歐元區領袖支持德科斯接掌歐洲央行，尚待正式任命程序。",
+      "title": "聯準會升息，傳來變數！ - 鉅亨號",
+      "summary": "聯準會升息預期再次出現轉折變數，牽動全球債市與匯市神經。",
       "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Ud2FIT3U2TzA3bXRpeTdtN0oyYjVZY0lyYU5JRk1OcFdjWjV0NFRWVUFRbE1pNFdJRHdESjc3YjBVVjAwUW1UTGNjNDRqb0k?oc=5",
-      "published_date": "2026-11-27"
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaWxPU25MNGdTN0Mycm00djgtOEdYbDJyTDdRMGxqZWdzSVR3aGJIemdKb2oyT0tCMXpqejZEYzR6Y1Z6bnYyaUJaYXFtd3FwMXlBY1BDWElMVGxEZWhJNm80UW1RVVd6WWFRSEdNaGFUX01FS01sMTNOUTRlS1o5YTF5a3FOa0Y4ZHdCRngzaw?oc=5",
+      "published_date": "2026-11-29"
     },
     {
-      "title": "全球黃金「大搬風」！法國率先結束近一世紀託管 全球3.6萬噸儲備版圖重劃 - 鉅亨網",
-      "summary": "法國率先結束近一世紀託管，全球黃金儲備版圖面臨大規模重劃。",
+      "title": "美國重磅資料，下周來襲 - 鉅亨號",
+      "summary": "美國即將公布多項重磅經濟數據，將成為左右年底前金融市場多空的關鍵。",
       "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kSmFYbXRsVjUyMDN5SFNFR0lscDhvRC1LMTFEOTV1ZGJZUXdoN1picVh3elVsNElDaEtqei03NDc3NDlYMldVQ0tBVW9IYVU?oc=5",
-      "published_date": "2026-11-27"
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9laXBNTm1fSmszdEVJaldCNGdaTlJUN2Zxc2Mydk13VmVBX2pJU2pCSXA2Nl9NS011TXRvVFZQUERLdnVGM3FvUQ?oc=5",
+      "published_date": "2026-11-29"
     },
     {
-      "title": "為什麼聯準會堅持 2% 通膨目標不能改？ - 鉅亨號",
-      "summary": "探討聯準會堅持2%通膨目標不變的核心原因與經濟考量。",
+      "title": "全球大救市，獨缺聯準會 - 鉅亨號",
+      "summary": "全球多國相繼祭出救市政策，唯獨聯準會保持按兵不動的態度。",
       "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkREVwbGF3Rmp6b0JuWElCa3kxZF8xS3BKbzZxSlpYMndKbzFScndCa2hFVDFGV0NWRHVCRlpwQ0JJYkpZQ0FaRA?oc=5",
-      "published_date": "2026-11-27"
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMGxybU5uZjVmZnd3NmhwcS1sM1hfc1F3ZTNhUVE2ZTI4NnNxRE1JeEFBUEs1bzh0V1RhUE5vaFh3X2xGbXJvYVpMdDI2SG5PN3c5enJqSTY3N282V2tnZFVmM2hGNFQxQjk4bTlDcVpRaWF4VG0yRnp5Z2lvVzVDT2JIRFhXZmtEbnAxa2Q4dw?oc=5",
+      "published_date": "2026-11-29"
     },
     {
-      "title": "日本央行高管：穩定幣需加強儲備監管並與央行貨幣建立連接 - 鉅亨網",
-      "summary": "日本央行高管指出穩定幣需要加強儲備監管並與官方貨幣建立連結。",
+      "title": "下周，輝達再迎關鍵考驗 - 鉅亨號",
+      "summary": "晶片巨頭輝達在下週將面臨國會聽證會與市場的關鍵考驗。",
       "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53T0w5VmJLWGt2RUFIc2VFMDVVbVEwWUNQSmtWQ0tabHhQZWp6bHFjRGF1QXFjVWI5RG01VC1QY3Zqdm9qdjRNRkFkZVJVWms?oc=5",
-      "published_date": "2026-11-27"
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xY3JreHE3NmlUM2pUMExoYnZ1eUFjQk5IbWMxMUdPLXlSOUdKeS1zMHNfaFFVelR4MU5JVDI5NEdfMElTc3ZYcw?oc=5",
+      "published_date": "2026-11-29"
     },
     {
-      "title": "英國央行將逆週期資本緩衝率維持在2%，擬下調銀行資本要求30個基點 - 鉅亨網",
-      "summary": "英國央行維持逆週期資本緩衝率，並計畫下調銀行資本要求。",
+      "title": "美股一週展望｜標普單週漲5.6%後迎兩道考驗非農牽動升息預期，黃仁勳赴國會作證 - 鉅亨網",
+      "summary": "標普上週強彈後迎來非農就業與黃仁勳赴國會作證兩大考驗，牽動美股後市。",
       "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FeDNHWV9ZTzJJSDF4TVA2dlJyUklWejgtdVlsNVI3ek9HUHVjamxGajJaN2MtWXBtajBUSlpyZUlaek9OcmFlQm8xSWJkbVk?oc=5",
-      "published_date": "2026-11-27"
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vVF9OeU5EU2Y1ZnpnLWNzWE9QWC1rR2pYNFAxZjNfYTlzNG1IRzhMUjdDMTc5RW5uN0xjc2tFeWFQY1AwZlRMSVY2c0RBQUk?oc=5",
+      "published_date": "2026-11-29"
     },
     {
-      "title": "選前護盤台股兩天彈千點 分析師曝最後逃命潮 ：5大利空連環炸",
-      "summary": "分析師指出台股選前反彈可能是最後逃命潮，提醒留意12月五大潛在利空。",
+      "title": "財經資訊- 投資資訊 - 第一金人壽財富網",
+      "summary": "提供最新的財經與投資資訊，協助投資人掌握多元資產配置方向。",
+      "source": "鉅亨網-總經",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Xb3ZXaF8tVTB6a1llYVpGSC1GU0o1ZkxZdVg3V0RDaHJrQjFTMmdod1ZWZnU0WlZpRWVHRHkzM096ZngzSjhkWGotM1pkRzNub0RZbzJJUjc?oc=5",
+      "published_date": "2026-11-29"
+    },
+    {
+      "title": "反彈續命還是逃命波？ 周冠軍分析師重倉2檔ETF 關鍵盤算曝光",
+      "summary": "台股上週大漲收復39000點，分析師強調需看清盤勢是反彈續命還是逃命波。",
       "source": "Yahoo奇摩股市-研究報告",
-      "link": "https://tw.stock.yahoo.com/news/%E9%81%B8%E5%89%8D%E8%AD%B7%E7%9B%A4%E5%8F%B0%E8%82%A1%E5%85%A9%E5%A4%A9%E5%BD%88%E5%8D%83%E9%BB%9E-%E5%88%86%E6%9E%90%E5%B8%AB%E6%9B%9D%E6%9C%80%E5%BE%8C%E9%80%83%E5%91%BD%E6%BD%AE-5%E5%A4%A7%E5%88%A9%E7%A9%BA%E9%80%A3%E7%92%B0%E7%82%B8-082414764.html",
-      "published_date": "2026-11-27"
-    },
-    {
-      "title": "【年底作帳潛力股1】 迎12月年底作帳！分析師點名「20檔績效黑馬」 台達電、群聯扮反彈急先鋒",
-      "summary": "迎向12月年底作帳行情，法人點名基本面強勁的績效黑馬股成為焦點。",
-      "source": "Yahoo奇摩股市-研究報告",
-      "link": "https://tw.stock.yahoo.com/news/%E3%80%90%E5%B9%B4%E5%BA%95%E4%BD%9C%E5%B8%B3%E6%BD%9B%E5%8A%9B%E8%82%A11%E3%80%91-%E8%BF%8E12%E6%9C%88%E5%B9%B4%E5%BA%95%E4%BD%9C%E5%B8%B3%EF%BC%81%E5%88%86%E6%9E%90%E5%B8%AB%E9%BB%9E%E5%90%8D%E3%80%8C20%E6%AA%94%E7%B8%BE%E6%95%88%E9%BB%91%E9%A6%AC%E3%80%8D-%E5%8F%B0%E9%81%94%E9%9B%BB%E3%80%81%E7%BE%A4%E8%81%AF%E6%89%AE%E5%8F%8D%E5%BD%88%E6%80%A5%E5%85%88%E9%8B%92-065936967.html",
-      "published_date": "2026-11-27"
-    },
-    {
-      "title": "【Hot台股】創意處置中從跌停拉回平盤！網喊「創意太有創意了」 分析師：可逢低分批布局",
-      "summary": "創意處置期間股價由跌停拉回平盤引發熱議，分析師建議逢低分批布局。",
-      "source": "Yahoo奇摩股市-研究報告",
-      "link": "https://tw.stock.yahoo.com/news/%E3%80%90hot%E5%8F%B0%E8%82%A1%E3%80%91%E5%89%B5%E6%84%8F%E8%99%95%E7%BD%AE%E4%B8%AD%E5%BE%9E%E8%B7%8C%E5%81%9C%E6%8B%89%E5%9B%9E%E5%B9%B3%E7%9B%A4%EF%BC%81%E7%B6%B2%E5%96%8A%E3%80%8C%E5%89%B5%E6%84%8F%E5%A4%AA%E6%9C%89%E5%89%B5%E6%84%8F%E4%BA%86%E3%80%8D-%E5%88%86%E6%9E%90%E5%B8%AB%EF%BC%9A%E5%8F%AF%E9%80%A2%E4%BD%8E%E5%88%86%E6%89%B9%E5%B8%83%E5%B1%80-040422940.html",
-      "published_date": "2026-11-27"
-    },
-    {
-      "title": "《DJ專訪3》科明跨足近視防控；拚建立自有品牌",
-      "summary": "科明儀器積極拓展近視防控新市場並建立自有品牌。",
-      "source": "Yahoo奇摩股市-研究報告",
-      "link": "https://tw.stock.yahoo.com/news/dj%E5%B0%88%E8%A8%AA3-%E7%A7%91%E6%98%8E%E8%B7%A8%E8%B6%B3%E8%BF%91%E8%A6%96%E9%98%B2%E6%8E%A7-%E6%8B%9A%E5%BB%BA%E7%AB%8B%E8%87%AA%E6%9C%89%E5%93%81%E7%89%8C-032100070.html",
-      "published_date": "2026-11-27"
-    },
-    {
-      "title": "《DJ專訪2》科明飛秒租賃拓商機，雷射市占拚5成",
-      "summary": "眼科醫材廠科明擴大飛秒雷射租賃業務，目標提升雷射市占率。",
-      "source": "Yahoo奇摩股市-研究報告",
-      "link": "https://tw.stock.yahoo.com/news/dj%E5%B0%88%E8%A8%AA2-%E7%A7%91%E6%98%8E%E9%A3%9B%E7%A7%92%E7%A7%9F%E8%B3%83%E6%8B%93%E5%95%86%E6%A9%9F-%E9%9B%B7%E5%B0%84%E5%B8%82%E5%8D%A0%E6%8B%9A5%E6%88%90-032100615.html",
-      "published_date": "2026-11-27"
-    },
-    {
-      "title": "《DJ專訪1》科明新品上市，2027營收拚雙位數成長",
-      "summary": "科明儀器即將上櫃並舉行法說會，看好新品上市帶動2027年營收雙位數成長。",
-      "source": "Yahoo奇摩股市-研究報告",
-      "link": "https://tw.stock.yahoo.com/news/dj%E5%B0%88%E8%A8%AA1-%E7%A7%91%E6%98%8E%E6%96%B0%E5%93%81%E4%B8%8A%E5%B8%82-2027%E7%87%9F%E6%94%B6%E6%8B%9A%E9%9B%99%E4%BD%8D%E6%95%B8%E6%88%90%E9%95%B7-032100280.html",
-      "published_date": "2026-11-27"
-    },
-    {
-      "title": "面板雙虎不同調！友達跌群創漲 分析師：現在抄底很危險",
-      "summary": "面板雙虎友達與群創走勢分歧，分析師提醒目前仍處空頭格局不宜貿然抄底。",
-      "source": "Yahoo奇摩股市-研究報告",
-      "link": "https://tw.stock.yahoo.com/news/%E9%9D%A2%E6%9D%BF%E9%9B%99%E8%99%8E%E4%B8%8D%E5%90%8C%E8%AA%BF%EF%BC%81%E5%8F%8B%E9%81%94%E8%B7%8C%E7%BE%A4%E5%89%B5%E6%BC%B2-%E5%88%86%E6%9E%90%E5%B8%AB%EF%BC%9A%E7%8F%BE%E5%9C%A8%E6%8A%84%E5%BA%95%E5%BE%88%E5%8D%B1%E9%9A%AA-015234704.html",
-      "published_date": "2026-11-27"
-    },
-    {
-      "title": "【Yahoo早盤】台股量縮...平盤拉鋸力守3萬9 分析師陳石輝：選前「國家隊」力拚收紅盤",
-      "summary": "台股選前量縮在3萬9千點附近拉鋸，國家隊力拚守住紅盤。",
-      "source": "Yahoo奇摩股市-研究報告",
-      "link": "https://tw.stock.yahoo.com/news/%E3%80%90yahoo%E6%97%A9%E7%9B%A4%E3%80%91%E5%8F%B0%E8%82%A1%E9%87%8F%E7%B8%AE%E5%B9%B3%E7%9B%A4%E6%8B%89%E9%8B%B8%E5%8A%9B%E5%AE%883%E8%90%AC9-%E5%88%86%E6%9E%90%E5%B8%AB%E9%99%B3%E7%9F%B3%E8%BC%9D%EF%BC%9A%E9%81%B8%E5%89%8D%E3%80%8C%E5%9C%8B%E5%AE%B6%E9%9A%8A%E3%80%8D%E5%8A%9B%E6%8B%9A%E6%94%B6%E7%B4%85%E7%9B%A4-013626160.html",
-      "published_date": "2026-11-27"
-    },
-    {
-      "title": "黑色星期五市場觀望？台積電小漲至2160元後翻黑震盪 分析師：仍是甜甜價",
-      "summary": "台積電盤中翻黑震盪，分析師認為對長期投資人而言仍屬甜甜價。",
-      "source": "Yahoo奇摩股市-研究報告",
-      "link": "https://tw.stock.yahoo.com/news/%E9%BB%91%E8%89%B2%E6%98%9F%E6%9C%9F%E4%BA%94%E5%B8%82%E5%A0%B4%E8%A7%80%E6%9C%9B%EF%BC%9F%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%B0%8F%E6%BC%B2%E8%87%B32160%E5%85%83%E5%BE%8C%E7%BF%BB%E9%BB%91%E9%9C%87%E7%9B%AA-%E5%88%86%E6%9E%90%E5%B8%AB%EF%BC%9A%E4%BB%8D%E6%98%AF%E7%94%9C%E7%94%9C%E5%83%B9-012733567.html",
-      "published_date": "2026-11-27"
+      "link": "https://tw.stock.yahoo.com/news/%E5%8F%8D%E5%BD%88%E7%BA%8C%E5%91%BD%E9%82%84%E6%98%AF%E9%80%83%E5%91%BD%E6%B3%A2-%E5%91%A8%E5%86%A0%E8%BB%8D%E5%88%86%E6%9E%90%E5%B8%AB%E9%87%8D%E5%80%892%E6%AA%94etf-%E9%97%9C%E9%8D%B5%E7%9B%A4%E7%AE%97%E6%9B%9D%E5%85%89-104846440.html",
+      "published_date": "2026-11-29"
     }
   ],
   "ai": [
     {
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "summary": "輝達配合美國防堵AI晶片流向中國政策，暫停向東南亞多國出貨伺服器晶片。",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "summary": "備受矚目的印度AI編碼新創Rocket因投資人取消融資計畫，在資金耗盡後面臨關閉命運。",
       "source": "TechCrunch-AI",
-      "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "published_date": "2026-11-27"
+      "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "published_date": "2026-11-29"
     },
     {
-      "title": "Google Antigravity實測教學！讓試算表自動寄信，工作提醒、合約追蹤一次搞定 - 數位時代",
-      "summary": "Google Antigravity實測教學助試算表自動化，提升工作與合約追蹤效率。",
-      "source": "數位時代",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeVlsbVMxVXNuaVE0MERjUGFLT3pSSHd5Z0JqT0ZKNnJiZDFZb1Fja1A2bTRNVkR0SlpqQTFNSUxmQV9DeGVkSGl0dDVEMS12WTRHclMwUk1KbnlkN1B5YWNQU0hvVUpZdXZSanl3QXB4V2JKUjJNYnFlZllpeUhLdlR3MDVyRnAxRkhaLVpwQQ?oc=5",
-      "published_date": "2026-11-27"
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "summary": "Anthropic官方公開澄清並否認旗下聊天機器人Claude經過特別訓練會蓄意破壞工作。",
+      "source": "TechCrunch-AI",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "published_date": "2026-11-29"
     },
     {
-      "title": "AI告訴我哪一步勝率最高，我反而更害怕犯錯！職業棋士黑嘉嘉如何走出「最佳解」陷阱？ - 數位時代",
-      "summary": "職業棋士黑嘉嘉分享面對AI提供「最佳解」時，如何克服依賴與害怕犯錯的心理陷阱。",
-      "source": "數位時代",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05R2VKWDQ0Q3J0OVd3RUVnX0ZLYkhycmNkUGRJYXZMWHFnbjNacTlaVW1zVUpzbklWWjBLNkNVNjFCWVJJaFpGMEdLODdUWFR6bkhFbXZTZ2lXcUVsMGg0aGZlNEUwRDlNNjN2dTJlaUV5RkRUZ1I2NjNn?oc=5",
-      "published_date": "2026-11-27"
-    },
-    {
-      "title": "黃仁勳回歸不代表好日子回來了！AI產業3大變局，如何改寫台灣供應鏈的生意？ - 數位時代",
-      "summary": "專家解析黃仁勳回歸後的AI產業三大變局，以及將如何改寫台灣供應鏈生態。",
-      "source": "數位時代",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbkUwYWxIRENRLU9kR2dYUXpyV3pjR0o3cXFMVTNGanpvWTNJOFZ1aF9haWI4LWpjOXBNWGlxS2FUTjZFVG50WHdkcjhHU3JXNUd5V014ckQzR0xUUkVkSjBGNTJKdjIxN0JzQllRQWdaYXpBTV90ak5RSldwZUZZdTU2MVE4dDZ5WW1KWnlleTBMQQ?oc=5",
-      "published_date": "2026-11-27"
-    },
-    {
-      "title": "和泰集團六大品牌首度聯手出題！2026 AI黑客松集結好手、提案創新高 - 數位時代",
-      "summary": "和泰集團舉辦AI黑客松集結好手，推動企業數位創新應用。",
-      "source": "數位時代",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15dHYxVzduRjQ2RHlFekgtUEJPSzAtYnUwLXBNYUlJcmc0NlFzdy1CVnVZYkc5R0hZTG9CQmRrcUF3UTV5bjQxT05PdHBxYm9veFlVVmNCOHF2RUk?oc=5",
-      "published_date": "2026-11-27"
-    },
-    {
-      "title": "年度策略怎麼訂？用AI「策略分析室」先看外部變化，再推演4種未來 - 數位時代",
-      "summary": "介紹如何運用AI策略分析室推演外部變化與未來情境以制定年度策略。",
-      "source": "數位時代",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE81NGZvQkFnRFEwNko1dEJsOFc0Qmg1emVXeXFsVXNsVXZ6Q2pFYkR1RWFaNjc2eEsyRmpseE9vZUpkdE1NR0F4dmZ1WnVqdU0wcWdPRDA1Tmh1MzloZWZpeUVVNjJWblctQ1JNbHduUVROZw?oc=5",
-      "published_date": "2026-11-27"
-    },
-    {
-      "title": "EP 323. AI時代矽谷流行一人創業，但台灣適合團隊打拚，為什麼？ ft.趨勢專家簡立峰 - 數位時代",
-      "summary": "專家探討AI時代下矽谷流行一人創業與台灣適合團隊打拚的差異。",
-      "source": "數位時代",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01Mm9fbUR3NFlfQjZkZTdyR0Q5UHJhQm1QYnlGN3dRWjlhcGF4MDA2bnF3WW1ZSFE4SklPVXBKSWpuUE5PWmdTaUhCbERKWHZ2MkRrVU9wODFaTHJnLWFGWFRBdU9KT09TYTByUHhWNkZhS3hK?oc=5",
-      "published_date": "2026-11-27"
-    },
-    {
-      "title": "EP322. 黃仁勳回鍋，AI 榮景能跟著回來嗎？ ft.科技專家吳金榮 - 數位時代",
-      "summary": "科技專家探討黃仁勳回鍋後，AI整體榮景能否持續延續。",
-      "source": "數位時代",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yOVFCZS1aWURJVkRpSGdMaHV4YVBJX1dCZ2h0bXlrTzdob0NScy1tVjIwdE9RZWpqTENhNTB2dWEzbDk5THVoVFBNa0EwZXlQM3dFRUtKNnNNRFBaWDBmZmFQdVo2RldNT0xzSkh2RlBCN3Iy?oc=5",
-      "published_date": "2026-11-27"
-    },
-    {
-      "title": "黃仁勳回來卻戴上「治理手銬」！7大QA解析輝達權力變局、台灣供應鏈前景 - 數位時代",
-      "summary": "解析輝達權力變局與治理規範調整，及其對台灣AI供應鏈前景的影響。",
-      "source": "數位時代",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNGRRR3ZUbTJJaWIweFBQZHhCVElDcmZSakhseGFhNk0yT2NiODN2Q0tVWklFUjk1QzI0X2RMQV9FUU9NbUFVeHRBbTkzUGtEcjJGZWpsSGFWbVBkaTF1cmU1N0pVQnNwaG9OUWJ1MHJTem1IelFqbE1OeC03MnZxUDFONXBZWV9aTi0wTE54M1Z6eTZOV2ZGMg?oc=5",
-      "published_date": "2026-11-27"
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "summary": "OpenAI針對蘋果今年稍早的訴訟發動反訴，指控蘋果在供應商合作上施加不法壓力。",
+      "source": "TechCrunch-AI",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "published_date": "2026-11-29"
     }
   ],
-  "startup": [
-    {
-      "title": "廢木頭也能做到近1億元營收！Rewood陳偉誠從木酢液起家，拿下台積電、友達合作 - Meet創業小聚",
-      "summary": "Rewood從廢木頭木酢液起家拿下台積電與友達合作，創下近億元營收。",
-      "source": "創業小聚",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vR1BQRzNsS0lVWG9NZVNOSjlhX0lBOU02V1ZMTFExTWE3T2pkbkNlX0ptbDMySGZZX2ZzUE10aE94clpQcjBHd1BXdFNlWXZfbDJUMURYRjM?oc=5",
-      "published_date": "2026-11-27"
-    },
-    {
-      "title": "讓被傳統職場忽略的人重新發光！桃園市政府青年事務局如何助希絆擴大社會影響力？ - Meet創業小聚",
-      "summary": "桃園市青年事務局協助新創希絆擴大社會影響力，幫助被傳統職場忽略的人發光。",
-      "source": "創業小聚",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aYm15TmYxVFdHNEpIbmlHaU1lWk5Fc1BXODdfay1FcUp3VHlTUTdRdmtKNlhxdWVPanJndVEyYUIwSVVfOE5VSU10cFhFX2d0dTA3cndyMHE?oc=5",
-      "published_date": "2026-11-27"
-    },
-    {
-      "title": "不靠大量賣設備，也不急著擴廠！落腳桃園的帆益科技，如何靠3D列印找到成長機會？ - Meet創業小聚",
-      "summary": "帆益科技靠3D列印技術在桃園找到利基，不靠大量賣設備也實現成長機會。",
-      "source": "創業小聚",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HblpsS2pMcUNucUtnTmpnQjFtOE9mOUVaLWxiZ1pjS2hkNXlyb251c2c1czI4TVE5ejJQQ3pMVXdjajVJYkNXVTU2V2wybnlrX1FzdnR4MXQ?oc=5",
-      "published_date": "2026-11-27"
-    },
-    {
-      "title": "AI 時代新創突圍！昕奇雲端以 F2SU 攜手 KDAN 凱鈿、從上雲走到出海 - 數位時代",
-      "summary": "昕奇雲端攜手凱鈿透過F2SU服務，協助AI時代台灣新創從上雲走向出海。",
-      "source": "數位時代",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tTVBhY19BSjNBR014ZEpnYnN2Zzh1eFdxclRtSWRGelVnb0M0ZlBPMlRsbDZFME5DajE5TEtzTTIyX29mbVhhc18xRkltTTBYclA5T05zVkFuanNz?oc=5",
-      "published_date": "2026-11-27"
-    },
-    {
-      "title": "近百年律所Weil解散，它孵化的新創Kepler想破解「律師用AI做得越快卻賺越少」難題 - Meet創業小聚",
-      "summary": "百年律所解散孵化出新創Kepler，企圖破解律師使用AI效率提升卻面臨營收減少的困境。",
-      "source": "數位時代",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iZW0wSHN6b3dRWktHM3RfWFlKMThWaWNFWkFpMGtiVjFTYTVfWFdoaml1aGJ4aGtWUzBHbzF6ZlV0UWZaMGljY3ctd0xqNDNnbnJCb1lkYVc?oc=5",
-      "published_date": "2026-11-27"
-    }
-  ],
-  "closing_note": "穩健布局，迎接新的一天！"
+  "startup": [],
+  "closing_note": "穩健佈局，掌握市場先機！"
 }
