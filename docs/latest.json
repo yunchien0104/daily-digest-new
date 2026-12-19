@@ -1,394 +1,618 @@
 {
-  "greeting": "早安！今天台股延續強彈氣勢，盤面熱鬧滾滾，一起來看看今天的重點財經與科技動態吧！",
+  "greeting": "早安！昨晚美股大風吹、台股洗三溫暖，今天我們一起把脈抓重點！",
   "taiwan_stocks": {
     "night_futures_note": "今日無夜盤資料，建議至台灣期貨交易所官網查看",
-    "top_volume_note": "成交量最大個股為主動中信台灣收益，成交量達7.19億股，收盤價6.47元。",
-    "hot_sector_note": "最熱類股為特選大蘋果報酬正向兩倍指數，強漲11.08%。",
+    "top_volume_note": "成交量最大焦點落在主動中信台灣收益（00406A），成交量突破9.3億股。",
+    "hot_sector_note": "電機機械類指數表現最強勁，漲幅達到4.02%。",
     "news": [
       {
-        "title": "大摩也按讚！大幅上修台灣2027年GDP衝8.7% 看好AI引擎「馬力全開」 - 鉅亨網",
-        "summary": "大摩大幅上修台灣2027年GDP預估至8.7%，看好AI引擎全面馬力全開。",
+        "title": "美國加強晶片出口管制與國安政策，影響科技產業與全球供應鏈動態 - 鉅亨網",
+        "summary": "美國持續加強晶片出口管制與國安政策，對全球科技供應鏈與產業動態造成深遠影響。",
         "source": "鉅亨網-科技產業",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jWjIweFY0Q2ZPRzVyUnhpa3RCSGNoTWdxSFJKOU04U3hsNDZ3ckxXWWt0cFE3dFBaNkh6b1ZmellhdWhWWE93bnZXTHJGZmtaWklz?oc=5",
-        "published_date": "2026-12-17"
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Bb1FPQmgtdnpYeUJvNUFZNTRZYVJQOVgzMHV4QVoteTVsdV94WGM1TlVPdVM0X0NTTHNCVFVLaU8yUi1vOFdlOGNfRFphVmgxeGtv?oc=5",
+        "published_date": "2026-12-18"
       },
       {
-        "title": "搶攻AI記憶體商機！兆豐銀主辦宇瞻50億元聯貸 超額認購1.43倍 - 鉅亨網",
-        "summary": "搶攻AI記憶體商機，兆豐銀主辦宇瞻50億元聯貸案，獲超額認購1.43倍。",
+        "title": "輝達股價飆升3000億，科技業面臨政策與市場挑戰的複雜局勢 - 鉅亨網",
+        "summary": "輝達股價強勢飆升3000億美元，反映科技巨頭在複雜政策與市場挑戰中展現韌性。",
         "source": "鉅亨網-科技產業",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOc2tlOUdRdzlpZkcxYWhuOWd0Y09wZjZ3aS1KWUZsaXdWbHR5cVJ4ZTZUSmxJTnVXSllqUE50VFRhai1qRWFhZEhpRzRpWTRFUmxXa2tDamNhNm1CdEZoWXJfckNycGJSajVmZk9EdW9HOUx6N3NkTVRBUlZFOXBPUmxR?oc=5",
-        "published_date": "2026-12-17"
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ET1htN0lvaG0zV0pMYTkzY25DN1FLMzg1M2NIVjBjWnA5RWdvNzRUOFVLbEVlUGl2MjkwR3doQk9IZXp6cFMzZElkS0ZTOHM?oc=5",
+        "published_date": "2026-12-18"
+      },
+      {
+        "title": "台灣金融科技市場迎升息與投資熱潮，科技股表現樂觀，全球資金成本上升影響深遠 - 鉅亨網",
+        "summary": "台灣金融科技市場受升息與投資熱潮推動，科技股前景樂觀，但全球資金成本上升仍需留意。",
+        "source": "鉅亨網-科技產業",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1YOHdqeEdISHFzZHR2WjRmd3lEajRERklUSmdXWTZtejdVVG5Mb1lpUmw3SU1sQ3NMc3BlVHVKN3NWWFdudTVyWWN5VFVxZkUyT21n?oc=5",
+        "published_date": "2026-12-18"
+      },
+      {
+        "title": "日本央行升息至1.5% 台股金融回暖 科技業加速數位轉型與資安強化 - 鉅亨網",
+        "summary": "日本央行升息至1.5%帶動台股金融回暖，同時促使科技業加速數位轉型與資安強化。",
+        "source": "鉅亨網-科技產業",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBINEJGeDZXUzRidlF5TTgwTlhFNHg5MHE4QmJVZngzbFdIYncwT3cxS0sxMDZNV0VVV2RUR043czlmQlVsakNpQ0VSM1kyUDFXOTMw?oc=5",
+        "published_date": "2026-12-18"
+      },
+      {
+        "title": "台股因普發現金政策及外資買盤上漲，半導體與金融股成為市場焦點 - 鉅亨網",
+        "summary": "在普發現金政策及外資買盤挹注下，台股半導體與金融類股成為盤面交投核心。",
+        "source": "鉅亨網-科技產業",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1hRjk2WHh0dFY1ZXY1YnJJSVFKSmJTSDF5T1Zxcm9sajJtaG5vbHB3TmVPel9GTm5fLWRsVzNRMlY2MDBVN1V5ZnQ2UUNZczVveXA4?oc=5",
+        "published_date": "2026-12-18"
+      },
+      {
+        "title": "地緣政治與科技監管影響市場：油價飆升、輝達股價上漲及政策變革引發關注 - 鉅亨網",
+        "summary": "地緣政治與科技監管持續干擾市場，油價飆升與輝達股價上漲成為投資人關注焦點。",
+        "source": "鉅亨網-科技產業",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwWUpFbWZUVmlra2dDSXZUSWY3WE1xazR3NU5YMjRYTnR1WkNnZldWQU5naGZ0cERSdGxBWElmLVBoSXdkVVoteUw0eGQteFR5Z3J3?oc=5",
+        "published_date": "2026-12-18"
+      },
+      {
+        "title": "科技與金融市場面臨AI與升息挑戰，企業靈活應對新機遇 - 鉅亨網",
+        "summary": "面對AI技術浪潮與升息夾擊，科技與金融企業正積極調整策略以應對新商機。",
+        "source": "鉅亨網-科技產業",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93YktYQkhXeGlxOGlxYjYxWVJtQkswX241NzYyYXdqdHdqZFpaNnI5LTNDZXA5QjJfR2xXLVA1NFBqN1g3T2Y1dmpKZ0drVXVwOVJZ?oc=5",
+        "published_date": "2026-12-18"
+      },
+      {
+        "title": "美股科技股迎來利好，輝達股價飆升10%引發AI需求信心高漲 - 鉅亨網",
+        "summary": "美股科技股迎來利好消息，輝達股價大漲10%帶動市場對整體AI需求的信心。",
+        "source": "鉅亨網-科技產業",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9oZ3I3ZWNmSUYtank1MGkzdFNVSUk5SEVwaVNzcFQ1LXRUeGFEd3dGWThmVVRCS0lzaHFaN1Z2Q1o4WnI5dVV3SVJXZWNOS3c?oc=5",
+        "published_date": "2026-12-18"
+      },
+      {
+        "title": "台灣高鐵啟動列車更新計畫，立法院通過現金發放，全球股市顯示回穩信號 - 鉅亨網",
+        "summary": "台灣高鐵啟動列車更新計畫，配合立法院現金發放政策，全球股市逐步釋放回穩信號。",
+        "source": "鉅亨網-科技產業",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sNF9EbVdha2NMMG9sNS0tUk43RldHNmI5X0NackhySVRJZGtBNHB2YmlKV2FyTXlYanN6eDRHWGRTX2ktb25JTUtTczRpM21XdGVZ?oc=5",
+        "published_date": "2026-12-18"
+      },
+      {
+        "title": "美股三巫日來臨，資安事件與全球市場動態引發關注 - 鉅亨網",
+        "summary": "美股適逢三巫日到期，資安事件與全球政經動態成為市場情緒的關鍵變數。",
+        "source": "鉅亨網-科技產業",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fOHhaNS1hdzcxblZpSllNVjJ6YkVIU3djZ2hJOHQwMzcwZ0Frc1FicnFtUTRicGZfcVczVUY1TGM3N1kwUHZkOHZ2X1RjZGFwazBn?oc=5",
+        "published_date": "2026-12-18"
       }
     ]
   },
   "us_stocks": {
-    "market_summary": "受科技股領軍反彈激勵，美股那斯達克指數連續兩日反彈，費半指數更是強勢飆升近6%。",
-    "tsm_adr_note": "台積電ADR受惠AI利多，強彈漲幅超過5%。",
+    "market_summary": "美股在空頭回補帶動下全面強彈，納斯達克大漲4%，費半指數更狂升逾8%。",
+    "tsm_adr_note": "台積電ADR受科技股強勢反彈激勵，展現亮眼漲幅。",
     "news": [
       {
-        "title": "〈美股早盤〉科技股領軍！那指連兩日反彈 美光財報接棒登場 - 鉅亨網",
-        "summary": "科技股領軍帶動美股早盤表現，那指連兩日反彈，市場正等待美光財報接棒登場。",
+        "title": "〈美股早盤〉美光財測降溫AI行情 那指開低、周線仍有望收紅 - 鉅亨網",
+        "summary": "美光釋出保守財測降溫AI行情，使那斯達克早盤開低，但整體周線仍有望收紅。",
         "source": "鉅亨網-美股個股",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1uQzlSQVY4bEVkamdtSS1SVDJqT2YzMThIczNQMklFYnlROWJ5aGZ0dk5CVFdpRkstWjlnbU1xRGRQclNwU28xd3ROeDcxRjA?oc=5",
-        "published_date": "2026-12-17"
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9feFBXek80RnlZSW5jZ084b1FPVzE0a3VtclhUZnl3SnM4Y1d4enVwX3MzMmVUdFFqdWZ0M25vRmZOX1g5NWRBdEhKLVB1c1E?oc=5",
+        "published_date": "2026-12-18"
       },
       {
-        "title": "軟體股2027年有望翻身跑贏大盤！瑞穗點名六大首選 甲骨文、Snowflake入列 - 鉅亨網",
-        "summary": "瑞穗證券點名六大軟體股首選，看好甲骨文與Snowflake等公司在2027年有望翻身跑贏大盤。",
+        "title": "史上最大「三巫日」來襲！美股逾9兆美元選擇權今集中到期 造市商把重頭戲留到年底？ - 鉅亨網",
+        "summary": "美股迎來史上最大三巫日，逾9兆美元選擇權集中到期，市場關注造市商結算動向。",
         "source": "鉅亨網-美股個股",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1jQW1hbnVJaU1tUEg2ZTZFZjRUTlZDaDNtVFdOdzMyajl5N092ZFlkWWZ0UE4xX0NoQm51UkRyczF2eUdra3JaZnl5ZGo3RWs?oc=5",
-        "published_date": "2026-12-17"
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WRlAyYlh6UXp6RnFQVlRjeVRWQU95cFZLOXk0T2s5eWtLSWFIYnd4VUJ1VzRPNUdweF9hQThCcm96YTU1SnpOSThLNW51MUE?oc=5",
+        "published_date": "2026-12-18"
       },
       {
-        "title": "《大賣空》貝瑞出清輝達賣權、改買長天期買權 卻警告熊市還很漫長 - 鉅亨網",
-        "summary": "大賣空主角貝瑞出清輝達賣權並改買長天期買權，但同時警告熊市仍相當漫長。",
+        "title": "晶片股正式步入新一輪多頭市場！歷史經驗揭後市可能走勢 - 鉅亨網",
+        "summary": "晶片股正式宣告步入新一輪多頭市場，歷史經驗顯示後市走勢值得期待。",
         "source": "鉅亨網-美股個股",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JdUVRMTZzQWZvdlZYV3NGVVRDZTEwQ1hpZVNxUWNQWF84djNOTFFFbk9Hb0RzT0RSWW1RamNhbXpuTklFcDE2Zms0ek16dFk?oc=5",
-        "published_date": "2026-12-17"
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwN1dNbFVjWUhiVU5lSFdJbmtFUXBHMGFFYk93cHBGY29ZRnpYQ0dpbFV0UjVEWG5uNzBIM0xIZUxsVE1HTkJiNXVCUVhhTUE?oc=5",
+        "published_date": "2026-12-18"
       },
       {
-        "title": "大家都在喊“AI泡沫要破了”，可這些AI核心股早就跌去70%了 - 鉅亨號",
-        "summary": "市場熱議AI泡沫是否將破裂，但部分AI核心概念股先前已大幅回檔修正。",
+        "title": "艾克曼喊美股「便宜得離譜」 布局微軟、Netflix、Uber等標的 - 鉅亨網",
+        "summary": "避險基金經理人艾克曼直言美股便宜得離譜，點名看好微軟、Netflix與Uber等標的。",
         "source": "鉅亨網-美股個股",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBfUVphbVFfSE12VkNQc05mVmJudHg2dlNuM2N3LWtkbmVSYVdoOThDbVVtVUoxSjQ1em5kWXNPeUZteXhyRjhtbA?oc=5",
-        "published_date": "2026-12-17"
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9KVm9ycExRUVpsajdCRldNQjh0dWVnbldYUGk1STFNUXhQUWw2MXZ6UElLWmxzaVhza0d1RXpROUdmcUE0VjBlaHV4VHAtZUU?oc=5",
+        "published_date": "2026-12-18"
       },
       {
-        "title": "美股不打烊首周成績單！夜盤成交406億美元 僅占日盤0.83% 輝達最熱門 - 鉅亨網",
-        "summary": "美股不打烊夜盤交易首週成績單出爐，成交406億美元，其中以輝達最受市場熱門關注。",
+        "title": "記憶體缺到請客戶自備！華為明年AI晶片出貨拚破200萬顆 搶輝達中國市占 - 鉅亨網",
+        "summary": "傳出記憶體短缺迫使客戶自備，華為明年AI晶片出貨目標拚破200萬顆以搶市。",
         "source": "鉅亨網-美股個股",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9hbXh0ODlRNkp0ODc5NmdTYlhqVjVyNmxOZ3JFazRFOTZldUg2ajN0dXkzRXdKcXc2aXpoOUxqRXhuVHE3d3Y1aXU2UjlpNlE?oc=5",
-        "published_date": "2026-12-17"
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlVmJRbkR2TXNVUnl5U2RFeFp6anlzaU1uR0tDT2c4N19QRG9QX3lZYzJaSzljbEQtcFRMaHZoTGlzcnFoUmRVV2VMY1hCdG8?oc=5",
+        "published_date": "2026-12-18"
       },
       {
-        "title": "〈美股盤後〉AI股回神！費半飆近6% 台積ADR漲超5% 美光、SanDisk齊噴 - 鉅亨網",
-        "summary": "AI類股買盤全面回神，費半飆近6%、台積電ADR大漲逾5%，美光等記憶體股同步噴出。",
+        "title": "查輝達的委員會裡也有股東！9名議員申報持股 合計最高估700萬美元 - 鉅亨網",
+        "summary": "國會調查輝達的委員會中遭爆有9名議員申報持股，總計最高估值達700萬美元。",
         "source": "鉅亨網-美股個股",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kMjdpaEZqV0Z0d2Noc2l3NWh2ckJ5UEVZSUFsZEhOQkNyX2ZSX3hUQ0hxWDQzR2huNlhERlNHUFF2T3NZUi1Zd3JrU05KWmM?oc=5",
-        "published_date": "2026-12-17"
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92bDM5LUViaWJuTUVDVFlIVExHemFqX0ZCN3YtSEFEMzZ3aFRRUlN3Um8tMEFpR2pSQzZ0RVBWYXAta2tHRnVrMFprckJ1VGc?oc=5",
+        "published_date": "2026-12-18"
       },
       {
-        "title": "德州環境政策推動科技投資，輝達面臨治理危機與市場挑戰 - 鉅亨網",
-        "summary": "德州環境政策推動科技投資，但輝達同時面臨治理危機與相關市場挑戰。",
-        "source": "鉅亨網-科技產業",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tVTdrdzRDb3NOXzZfbE9qS2NCaXJWRDRhUXFiVHFiVkR0MC1LWVlaYWFETUtYQURrSlFJU25uT0NCdDJoV2Vsck5tZUd3dVk?oc=5",
-        "published_date": "2026-12-17"
+        "title": "史上最大「三巫日」登場！7.6兆美元選擇權到期 花旗：未必引發美股大震盪 - 鉅亨網",
+        "summary": "花旗指出7.6兆美元選擇權到期未必會引發美股出現劇烈震盪。",
+        "source": "鉅亨網-美股個股",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE16dG1xbEF3VGNMTDBOZVdBQUtZR3B2Z3U2YnJ4cnM4em5CbzNqLUJDbHRmbnBhdDRIS2pMY2tjTkN4WHdYbnoyQ0JfZk56OTg?oc=5",
+        "published_date": "2026-12-18"
       },
       {
-        "title": "三星投資1,330億擴建晶圓廠，輝達面臨調查，美股科技股漲幅收斂，市場風險上升 - 鉅亨網",
-        "summary": "三星大舉投資擴建晶圓廠，加上輝達面臨調查，使美股科技股漲幅收斂、風險升溫。",
-        "source": "鉅亨網-科技產業",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zamNOX0IwUlNFN0NaSnlaTHpNemRCSXl1UFZZQmlBY3N5M2lDTEoxRlU4ZFFmUTVaa1FJU01oT0I1Z1QtREJQZVc4a2E5UXM?oc=5",
-        "published_date": "2026-12-17"
+        "title": "〈美股盤後〉輝達飆近12%！費半大漲8%那指強彈4% 科技股領軍反彈 - 鉅亨網",
+        "summary": "輝達飆升近12%領軍美股反彈，費半大漲8%、那指強彈4%，科技股全面回神。",
+        "source": "鉅亨網-美股個股",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xU3pYM192Ui1LdEYzS1RNcGdqaWU5OVRxdFFDUEdJRDc3OHlyRXdHRU5xQTJjS2dmek1zUmlDU1BYVWxzZ29VVl93dlRXTk0?oc=5",
+        "published_date": "2026-12-18"
       },
       {
-        "title": "德州科技崛起，輝達與特斯拉面臨多重挑戰及市場反應冷淡 - 鉅亨網",
-        "summary": "德州科技聚落崛起，但輝達與特斯拉在當地擴張時仍面臨多重挑戰與冷淡反應。",
-        "source": "鉅亨網-科技產業",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1aSDlWVG5lT1M1dUEzVllsNm9pTXc4UlVQbXhaZnd5Q293Q0Z5anUzZmoyRHpOdUxfR2lGdWwxemY3YlU5aVhIQk1zazlmbWc?oc=5",
-        "published_date": "2026-12-17"
+        "title": "史上最大「三巫日」登場！7.6兆美元選擇權到期 花旗：未必引發美股大震盪 - 鉅亨網",
+        "summary": "史上最大三巫日登場，7.6兆美元選擇權到期，法人預期市場衝擊有限。",
+        "source": "鉅亨網-美股個股",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uT0hXRU11NWhPWnEwc1pvSHQyUnI4NGZuSDh6TVlpN2FfRGx1U2MzSHVIeXpBZHpTamJLSERUaUpTdjRCd3lEN09ya1I4Rjl3M0JB?oc=5",
+        "published_date": "2026-12-18"
       },
       {
-        "title": "思科前執行長警告：未來五年內半數AI公司恐倒閉 - 鉅亨網",
-        "summary": "思科前執行長公開警告，未來五年內恐有半數AI新創公司面臨倒閉危機。",
-        "source": "鉅亨網-科技產業",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TVThHMF9lVlBnWGRuX2dnUWRPSmRlNFRmUnB5X3JHalc5X0E4UVR1WDF4OG1Gdm1GQmM1Z2hoTkQ4bEwxWjJHOUpwVnFOdGwwckVJ?oc=5",
-        "published_date": "2026-12-17"
+        "title": "史上最大「三巫日」今晚駕到！7.6兆美元期權即將到期但未必引發美股大震盪| 美股 - 鉅亨號",
+        "summary": "美股期權迎來巨量到期日，市場審慎評估三巫日對盤勢的實際影響力。",
+        "source": "鉅亨網-美股個股",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA4ejNpcnRUQWJKaHhVVzhWQ2xUSFpzM1NXUjFyNmFpWWYySlB5dFNiZHFyaVJCT2ctRnQ2UnA2ZFhnTDFOankyNw?oc=5",
+        "published_date": "2026-12-18"
       },
       {
-        "title": "從分治到混戰，科技巨頭的「軍閥化」 - 鉅亨網",
-        "summary": "深入剖析科技巨頭從過往的各自為政逐步走向如今混戰的「軍閥化」趨勢。",
-        "source": "鉅亨網-科技產業",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2bjM2ZVlJbmlhZzh4cUVIaWNleUR4NUVMV3NkWGhVWGJtSjdsRFBISlZ5M3MtYjVIOElFZHNhVEV3LVpRWGpzLXI1czQ4Uk0?oc=5",
-        "published_date": "2026-12-17"
-      },
-      {
-        "title": "美國半導體投資上升與企業治理挑戰並存，科技股前景引發市場擔憂 - 鉅亨網",
-        "summary": "美國半導體投資持續上升，但企業治理挑戰並存，引發市場對科技股前景的擔憂。",
-        "source": "鉅亨網-科技產業",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1OMGZCVF96anNVQjgwN2xFdmx6dmRUVlR2S3RlaUJ4b05tMkFhMjd3Q3NGRnNmTVNoT2FMNlVnTFdpck1lZ2VRWllfNTl1WkU?oc=5",
-        "published_date": "2026-12-17"
-      },
-      {
-        "title": "巴菲特為何錯過輝達？15年心腹揭「95%選股鐵律」、「股神最痛醜聞」 - 鉅亨網",
-        "summary": "15年心腹揭露巴菲特錯過輝達的原因，指出其95%選股鐵律與過去的投資遺憾。",
-        "source": "鉅亨網-科技產業",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE56V2tVSDI5OXBudTd1MHhyM21yZl9PcldTYm12TVBOU29aYUZ3b2dDeTg3cXA5dDhKLU9vMzZBejRZRkxKR3cxdnhzdnRLbTY4enZF?oc=5",
-        "published_date": "2026-12-17"
+        "title": "美股收盤 空頭回補引爆美股反彈，納指大漲4%；AI交易全線回溫，費半指數升逾8%，輝達暴拉12%；滯脹陰雲下美債遭拋售，金屬普漲 - 鉅亨號",
+        "summary": "空頭回補引爆美股強彈，AI交易全面回溫，惟滯脹陰雲導致美債遭拋售、金屬價格普漲。",
+        "source": "鉅亨網-美股個股",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9FS0N6NEo0QmEyR3hDblNxbXBpeTFZS2c4NDBUTGlYSk1xZnkzaXJCZlpUTlRNMVFoU1JPT2xkVEthSnpZREtHZg?oc=5",
+        "published_date": "2026-12-18"
       }
     ]
   },
   "macro": [
     {
-      "title": "AI泡沫破裂或輕易改寫2027年聯準會政策劇本 降息潮將提前到來？ - 鉅亨網",
-      "summary": "AI泡沫破裂的疑慮可能改寫2027年聯準會政策劇本，市場關注降息潮是否會提前到來。",
+      "title": "今年一起升息 明年誰先降？十大央行利率動向一次看 - 鉅亨網",
+      "summary": "今年全球主要央行同步升息後，市場高度聚焦明年誰將率先啟動降息循環。",
       "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mZkZQU3Q0LURZTVctWVZ5ZlprUGtSN2JaWWNwdENnTWFzZG1nUWJOaks2aHpLTXB4OTFmWGZBSUxpZjNQT2NZQ2FvVlRZZWc?oc=5",
-      "published_date": "2026-12-17"
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02X3l0T2dqV1dlZnhpR0NyRzNvY3BHMGk4aVhvQUpET25Fc3RZcE8yRnU1eElnRXd0NUdfeFVLOVdHY20ydHE4VDk0RV9NWWFhSXRB?oc=5",
+      "published_date": "2026-12-18"
     },
     {
-      "title": "歐洲央行今年第三度升息！利率升至2.75% 明年通膨預測大幅上修至3.1% - 鉅亨網",
-      "summary": "歐洲央行今年第三度升息將利率調升至2.75%，並大幅上修明年通膨預測至3.1%。",
+      "title": "英國央行意外按兵不動 瑞銀為何仍堅定看好英鎊前景？ - 鉅亨網",
+      "summary": "英國央行意外維持利率不動，瑞銀分析仍看好英鎊後市表現。",
       "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nRzYxWlVfZlZYa1k4UG5QSm8yU083ZlEydkpwdlVtY2xMRzFQRXEzTnI3eGpJSFhBNEpVUjNXa1J4MUxqSGZHZXRkdmJQdFkyXzB3?oc=5",
-      "published_date": "2026-12-17"
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZT2JONkFqdG5xWjBWSFNqWktPS1ptSWtwaVIwTnlraTlfNFNWUFdsSUlUSlhpU2RBeGZaOVhNYVdxT19hdllRU3BINS1CaDA?oc=5",
+      "published_date": "2026-12-18"
     },
     {
-      "title": "英國央行5比4驚險按兵不動！維持利率4% 最快明年2月再升 - 鉅亨網",
-      "summary": "英國央行以5比4驚險決議按兵不動，維持利率4%水準，最快可能於明年2月再度升息。",
+      "title": "「聯準會看跌期權」還靈嗎？高盛：2027年春前難見降息 - 鉅亨網",
+      "summary": "高盛警告在通膨明顯降溫前，2027年春季前恐難見聯準會降息，「聯準會看跌期權」恐失效。",
       "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ueC1TZU1KbFpWcHktLVdMc1pyYjNBWHNiX1NEUjhIYTdibjliUmp2b25GZUJSRHRBU05CRjc0ZW5xMVBnMkVZUEE1b29hTFF2TExv?oc=5",
-      "published_date": "2026-12-17"
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2VXhNeVk1SzRUQ3c2MTE5aXdwTURta2dCcVhGeGRTNGpMSEluZmt0eUFsWGlhMGtMcExDcGhtTXlUbmpNU0lxMnFSSlVMTDQ?oc=5",
+      "published_date": "2026-12-18"
     },
     {
-      "title": "〈央行理監事會〉2年半來首度升息半碼 憂心「恐有第二輪通膨效應」 - 鉅亨網",
-      "summary": "台灣央行召開理監事會，迎來兩年半來首度升息半碼，主要擔憂恐出現第二輪通膨效應。",
+      "title": "美、台、日三家央行一起升息，為什麼股市反而連漲兩天？ - 鉅亨號",
+      "summary": "美、台、日三家央行同步升息，股市卻意外逆勢連漲兩天，引發市場熱議。",
       "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jdVFJcDdPX1BiZUJwei1FLWNmSTM0bThrSnl0ZV9ScXM3Ui1uZmxtb1Azc3ZsWWtIZHJMZFNIcmlWZ0I0emQxdEJjMVp3Q0d2Smdj?oc=5",
-      "published_date": "2026-12-17"
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB5cEtINXVjMmRrcUFmdnFXSVpHczJyaDJTUTMza19jTE9fbjd4SzJqQ0F5ck1KV09vMjEzVld4OER0eUNZZUNPYg?oc=5",
+      "published_date": "2026-12-18"
     },
     {
-      "title": "新興市場光環褪色！Fed鷹派嚇跑外資 債券基金5周失血242億美元 創疫情以來最快 - 鉅亨網",
-      "summary": "聯準會鷹派立場嚇跑外資，新興市場光環褪色，債券基金5週失血規模創疫情以來最快。",
+      "title": "哈塞特：聯準會決策可能仍在沿用「過時」的思維 - 鉅亨網",
+      "summary": "川普經濟幕僚哈塞特批評，聯準會目前的決策邏輯可能仍在使用過時的思維。",
       "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rbFRxS1hySXNlVFhON3JSZFc1aVBkUGNDZHp6RUw2ZTk2TThEYlgxU1hRM3lhRG91a2xRdlI3elZCbGpCWkRaOVVfRQ?oc=5",
-      "published_date": "2026-12-17"
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4zN09CWFYwVVRFRXE4aVgyUWFRMHdpQjRlTjJnTlY5dDJVNjFqbFJZbUE2ak9yN0JHb2h5LVA5dk9wR2RVOHM1VU9iZzdoTHM?oc=5",
+      "published_date": "2026-12-18"
     },
     {
-      "title": "未來兩天，三大央行集體議息：歐洲央行、日本央行預計升息25個基點，英國央行加息預期升溫；主要經濟體升息處理程序，或延續至明年上半年| 宏觀 - 鉅亨號",
-      "summary": "全球主要央行密集集體議息，歐洲與日本預計升息25個基點，緊縮循環恐延續至明年上半年。",
+      "title": "日元不再甜了？日央行升息至1.5% 貝萊德解析弱日元3大關鍵 - 鉅亨網",
+      "summary": "日本央行升息至1.5%讓日元不再便宜，貝萊德深入解析弱日元背後的3大關鍵因素。",
       "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1mQWZiSFlGbGpvVnFleklFTGt0bnl1WEV4Ul9MdWFWVjZZNXZFT3RwYUJ2ZlQ4eElsamlMaUtZaDlMV1pESHVqdA?oc=5",
-      "published_date": "2026-12-17"
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BTzRXTmcxdUdVdXhzLTRXY0RIWFBiellsRHVBYWN3UmJybWNaTzZHTmRBRzBfRG5RVDhZdXdPam9tLVc0ZnhmVGNiOFE2QWM?oc=5",
+      "published_date": "2026-12-18"
     },
     {
-      "title": "貝森特批聯準會只會「看後視鏡」 市場已開始作出反應 - 鉅亨網",
-      "summary": "美國財政部官員貝森特公開批評聯準會政策「只會看後視鏡」，市場已開始對此做出反應。",
+      "title": "聯準會升息空間將盡？機構研判黃金明年下半年上看5000美元 - 鉅亨網",
+      "summary": "機構研判隨著聯準會升息空間有限，明年下半年黃金價格上看5000美元。",
       "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SVXltMzU5eWxhVTdaaEJaWlJfTzFuSEJPZVpydmFPYUhoQmNJZVVFQUliMXF6S05PMmFYYlVPSUp2cFJLeC1yMTBsekdMTGx0SXdJ?oc=5",
-      "published_date": "2026-12-17"
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04NTdGRHpRUXhvWVlhNldOaFdoYV9mTFB4Mk5pX293enU3STZBQ2dpWjlKN0J1TDlpNUNUWWFoSEt3dXB1ZEdRZ3FuTTRJNVk?oc=5",
+      "published_date": "2026-12-18"
     },
     {
-      "title": "抗通膨韌性仍存 挪威央行維持利率4.5% 但暗示不排除進一步升息 - 鉅亨網",
-      "summary": "挪威央行維持利率4.5%不變，但考量抗通膨韌性仍存，暗示不排除未來進一步升息。",
+      "title": "「聯準會看跌選擇權」不靈了！高盛警告：通膨未明顯降溫前 Fed難降息撐美股 - 鉅亨網",
+      "summary": "高盛再度警告通膨未降溫前Fed難以降息護盤，期權保護傘效果恐大打折扣。",
       "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lMTVyYkZZY1RrdkpNVGtVdElVUlhoQXZxd0V5NXlDbGI0SkZkVWdBNlpyd19vcUlubllFUmhSbWlpYWxDazV5NVZpSklJdWNoVkNj?oc=5",
-      "published_date": "2026-12-17"
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40VWNRY1NncDJKY1R5TGNoSU53R0hoQzhLX1NCdWdKd2lIQnkzSHdkUzBpb1dBQ3AwZmprUHFNTUl6bWFCZXZGSE10XzM1SlE?oc=5",
+      "published_date": "2026-12-18"
     },
     {
-      "title": "〈央行理監事會〉楊金龍：不能用過往經驗直覺判斷台幣 - 鉅亨網",
-      "summary": "台灣央行總裁楊金龍表示，面對當前變局，不能再用過往的歷史經驗來直覺判斷台幣走勢。",
+      "title": "「聯準會看跌選擇權」不靈了！高盛警告：通膨未明顯降溫前 Fed難降息撐美股 - 鉅亨網",
+      "summary": "高盛重申通膨僵固將使聯準會延後降息時點，美股缺乏資金寬鬆政策護航。",
       "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CTWVwZEJsY2RxSnU1bHNOcDc5VXdyVGljdlJvRHhYMmd1MjY3LVdFNlI4ZV96UHZDb1VoSkxWbnFlQ1FRbEhzOWpUaWJsQmM?oc=5",
-      "published_date": "2026-12-17"
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FVTFISGp0dHc3OExEbEpubHMwRGNyVWtPNExxc3RZV2hIa05Ra0psTkxKOFRLcnZLbnl2WWlrZnZHc1I0OUFkU3pZTTBWYmJ0LTFz?oc=5",
+      "published_date": "2026-12-18"
     },
     {
-      "title": "貝森特砲轟Fed太常看後照鏡！憂升息過頭恐傷經濟 加劇美股賣壓 - 鉅亨網",
-      "summary": "貝森特再度砲轟Fed決策落後，擔憂升息過頭恐傷及實體經濟並加劇美股賣壓。",
+      "title": "12.18早報 歐英央行鬆綁引爆空頭軋空 但日央行升息與美股四巫日緊隨其後 - 鉅亨網",
+      "summary": "歐英央行政策鬆綁引發空調軋空，但日央行升息與美股四巫日隨之夾擊。",
       "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xd0VUZlIyZlAtTVJ0QlpTT1BqTGF0eUxBOXA0a21fdkFiMlI0c2k5bE1zNmc3NnNGdzNBNFJUWGppZ1E5SlVjTTBjMjViWHc2b1NJ?oc=5",
-      "published_date": "2026-12-17"
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZbHM2TU95VVo2U3NMck9wQlprSUhNNEZaVVgtUmxrZVBEMlNZNExZXzM2dmt3VFVSTmlLUFVKcUVLZHl2aThMemt1NEVfV3h1TXc4?oc=5",
+      "published_date": "2026-12-18"
     },
     {
-      "title": "歐洲央行今年第三度升息！利率升至2.75% 明年通膨預測大幅上修至3.1% - 鉅亨網",
-      "summary": "歐洲央行再度升息至2.75%，反映歐元區對抗通膨的壓力依舊嚴峻。",
+      "title": "聯準會升息空間將盡？機構研判黃金明年下半年上看5000美元 - 鉅亨網",
+      "summary": "市場機構看好聯準會升息循環將近尾聲，推升黃金在明年下半年的避險與上漲動能。",
       "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MX3o1cjJLNUVHbFhSbmh4LUxGdTV2QjJVTkFRaU43UFdweWhRQkFNMVdQV0M0MEhsQUIyN05sWHFfSm5iMUZGUHhOSlhwYnM?oc=5",
-      "published_date": "2026-12-17"
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hY0x5Um02T0VxaXc0Mk9tS3YxaWxwZlB3dmpVNkx4T1hiTjNIb1lOWVAzR2diWGF1YUNjNWtiUmk1ZGVGZ0t1a0NWbFJSZ3RjMUN3?oc=5",
+      "published_date": "2026-12-18"
     },
     {
-      "title": "〈央行理監事會〉鄉林賴正鎰：讓資金回歸正常流動並帶動經濟均衡成長 - 鉅亨網",
-      "summary": "業界代表針對台灣央行理監事會決議發表看法，期盼資金回歸正常流動以帶動經濟均衡成長。",
+      "title": "川普對華許「目前感到失望」不滿聯準會升息 - 鉅亨網",
+      "summary": "川普對華府政策表達失望，並公開對聯準會的升息舉措表示不滿。",
       "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95NlFDNkNqR24zelNVTFh1Z1RDRnhOYWhkVXlVWVI3cjBmRXJDc3Z3STdSd3VTSE9uLUVzZ2VCUngzX284Qjlhd0pwVFh3bkU?oc=5",
-      "published_date": "2026-12-17"
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PTmowVEJyYmpOODJYckhFVjBqOEdxQmVzdHFVNUVNMG5WcWtOeVRKWktZajh3dHRNV1JvSUliVTJ6c2U5STBtY3JaOU5kYlc1NDFv?oc=5",
+      "published_date": "2026-12-18"
     },
     {
-      "title": "國安基金沒這麼神！台股大暴V強拉 分析師揭背後真正推手",
-      "summary": "分析師指出台股強彈背後主因並非全靠國安基金，而是亞股同步走揚與市場情緒修復帶動。",
+      "title": "輝達飆升近12%引領美股大漲，英國央行意外按兵不動，油價續漲4% - 鉅亨號",
+      "summary": "輝達大漲帶動美股上攻，英國央行按兵不動，國際油價則續揚4%。",
+      "source": "鉅亨網-總經",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1EdnJyeWE5NHQwYzU0a2ptX00xZVJJWkQ4bjZxY3I4X0Q5Nnp2bGtPRGJKMmk1djVTeldnbFpCRjRXeGtUWl9jNg?oc=5",
+      "published_date": "2026-12-18"
+    },
+    {
+      "title": "台股2日反彈幾乎全吐光！ 分析師示警：大屠殺恐才剛開始",
+      "summary": "台股盤中震盪逾千點後漲幅收斂，分析師示警大屠殺恐才剛開始，未穩站3萬9千點。",
       "source": "Yahoo奇摩股市-研究報告",
-      "link": "https://tw.stock.yahoo.com/news/%E5%9C%8B%E5%AE%89%E5%9F%BA%E9%87%91%E6%B2%92%E9%80%99%E9%BA%BC%E7%A5%9E-%E5%8F%B0%E8%82%A1%E5%A4%A7%E6%9A%B4v%E5%BC%B7%E6%8B%89-%E5%88%86%E6%9E%90%E5%B8%AB%E6%8F%AD%E8%83%8C%E5%BE%8C%E7%9C%9F%E6%AD%A3%E6%8E%A8%E6%89%8B-085443870.html",
-      "published_date": "2026-12-17"
+      "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A12%E6%97%A5%E5%8F%8D%E5%BD%88%E5%B9%BE%E4%B9%8E%E5%85%A8%E5%90%90%E5%85%89-%E5%88%86%E6%9E%90%E5%B8%AB%E7%A4%BA%E8%AD%A6-%E5%A4%A7%E5%B1%A0%E6%AE%BA%E6%81%90%E6%89%8D%E5%89%9B%E9%96%8B%E5%A7%8B-085800568.html",
+      "published_date": "2026-12-18"
     },
     {
-      "title": "【Yahoo早盤】台股跳空大漲逾1300點站回3萬8 分析師郭憲政：多方持續控盤",
-      "summary": "美股大漲激勵台股早盤跳空大漲逾1300點，一舉收復37000點與38000點大關。",
+      "title": "別被反彈騙了！台股狂拉4500點後露敗象 分析師：又有鬼故事",
+      "summary": "分析師提醒投資人別被短線反彈迷惑，台股狂拉後浮現敗象與潛在利空。",
       "source": "Yahoo奇摩股市-研究報告",
-      "link": "https://tw.stock.yahoo.com/news/%E3%80%90yahoo%E6%97%A9%E7%9B%A4%E3%80%91%E5%8F%B0%E8%82%A1%E8%B7%B3%E7%A9%BA%E5%A4%A7%E6%BC%B2%E9%80%BE1300%E9%BB%9E%E7%AB%99%E5%9B%9E3%E8%90%AC8-%E5%88%86%E6%9E%90%E5%B8%AB%E9%83%AD%E6%86%B2%E6%94%BF%EF%BC%9A%E5%A4%9A%E6%96%B9%E6%8C%81%E7%BA%8C%E6%8E%A7%E7%9B%A4-015534364.html",
-      "published_date": "2026-12-17"
+      "link": "https://tw.stock.yahoo.com/news/%E5%88%A5%E8%A2%AB%E5%8F%8D%E5%BD%88%E9%A8%99%E4%BA%86-%E5%8F%B0%E8%82%A1%E7%8B%82%E6%8B%894500%E9%BB%9E%E5%BE%8C%E9%9C%B2%E6%95%97%E8%B1%A1-%E5%88%86%E6%9E%90%E5%B8%AB-%E5%8F%88%E6%9C%89%E9%AC%BC%E6%95%85%E4%BA%8B-082346530.html",
+      "published_date": "2026-12-18"
     },
     {
-      "title": "國安基金今拚銀彈加碼！分析師揭3大劇本：最慘台股恐再探底",
-      "summary": "立法院財委會審查國安基金動用資金上限，分析師也針對台股後市走勢提出不同劇本預測。",
+      "title": "《美股主題週報》改善人類生活的創新藥物—LLY、NVO、AZN",
+      "summary": "美股主題週報指出創新藥正由注射轉向口服化，大型藥廠積極透過併購補強專利懸崖。",
       "source": "Yahoo奇摩股市-研究報告",
-      "link": "https://tw.stock.yahoo.com/news/%E5%9C%8B%E5%AE%89%E5%9F%BA%E9%87%91%E4%BB%8A%E6%8B%9A%E9%8A%80%E5%BD%88%E5%8A%A0%E7%A2%BC-%E5%88%86%E6%9E%90%E5%B8%AB%E6%8F%AD3%E5%A4%A7%E5%8A%87%E6%9C%AC-%E6%9C%80%E6%85%98%E5%8F%B0%E8%82%A1%E6%81%90%E5%86%8D%E6%8E%A2%E5%BA%95-005355321.html",
-      "published_date": "2026-12-17"
+      "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E4%B8%BB%E9%A1%8C%E9%80%B1%E5%A0%B1-%E6%94%B9%E5%96%84%E4%BA%BA%E9%A1%9E%E7%94%9F%E6%B4%BB%E7%9A%84%E5%89%B5%E6%96%B0%E8%97%A5%E7%89%A9-lly-nvo-azn-065600936.html",
+      "published_date": "2026-12-18"
+    },
+    {
+      "title": "《美股主題週報》高齡化社會的醫療照護—WELL、HUM、ENSG",
+      "summary": "高齡化社會推升醫療照護需求，高齡住宅與護理資產持續吸引長線資本進駐。",
+      "source": "Yahoo奇摩股市-研究報告",
+      "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E4%B8%BB%E9%A1%8C%E9%80%B1%E5%A0%B1-%E9%AB%98%E9%BD%A1%E5%8C%96%E7%A4%BE%E6%9C%83%E7%9A%84%E9%86%AB%E7%99%82%E7%85%A7%E8%AD%B7-well-hum-ensg-064600234.html",
+      "published_date": "2026-12-18"
+    },
+    {
+      "title": "《美股主題週報》不一定要自己擁有：共享經濟—UBER、LYFT、ABNB",
+      "summary": "共享經濟平台面臨演算法定價與保險等嚴格監管，同時積極拓展應用場景。",
+      "source": "Yahoo奇摩股市-研究報告",
+      "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E4%B8%BB%E9%A1%8C%E9%80%B1%E5%A0%B1-%E4%B8%8D-%E5%AE%9A%E8%A6%81%E8%87%AA%E5%B7%B1%E6%93%81%E6%9C%89-%E5%85%B1%E4%BA%AB%E7%B6%93%E6%BF%9F-uber-064200515.html",
+      "published_date": "2026-12-18"
+    },
+    {
+      "title": "《美股主題週報》就算高通膨，人們還是買—COST、WMT、SBUX",
+      "summary": "高通膨未壓垮消費力，反而促使民生支出向Costco與Walmart等低價通路集中。",
+      "source": "Yahoo奇摩股市-研究報告",
+      "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E4%B8%BB%E9%A1%8C%E9%80%B1%E5%A0%B1-%E5%B0%B1%E7%AE%97%E9%AB%98%E9%80%9A%E8%86%A8-%E4%BA%BA%E5%80%91%E9%82%84%E6%98%AF%E8%B2%B7-cost-wmt-060200541.html",
+      "published_date": "2026-12-18"
+    },
+    {
+      "title": "《美股主題週報》LNG運輸與能源安全—LNG、ET、WMB",
+      "summary": "荷莫茲海峽LNG船受損推升運輸風險與保費，能源安全成為市場新定價變數。",
+      "source": "Yahoo奇摩股市-研究報告",
+      "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E4%B8%BB%E9%A1%8C%E9%80%B1%E5%A0%B1-lng%E9%81%8B%E8%BC%B8%E8%88%87%E8%83%BD%E6%BA%90%E5%AE%89%E5%85%A8-lng-et-wmb-054100926.html",
+      "published_date": "2026-12-18"
+    },
+    {
+      "title": "《美股主題週報》飛天跑車—JOBY、EVEX、EVTL",
+      "summary": "eVTOL飛天跑車產業焦點從原型展示轉向取證審查與日常營運落地。",
+      "source": "Yahoo奇摩股市-研究報告",
+      "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E4%B8%BB%E9%A1%8C%E9%80%B1%E5%A0%B1-%E9%A3%9B%E5%A4%A9%E8%B7%91%E8%BB%8A-joby-evex-evtl-053800193.html",
+      "published_date": "2026-12-18"
+    },
+    {
+      "title": "《美股主題週報》循環經濟模式—WM、WCN、KBR",
+      "summary": "歐盟擬推動循環經濟法案統一再生料標準，循環市場正轉向制度化交易。",
+      "source": "Yahoo奇摩股市-研究報告",
+      "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E4%B8%BB%E9%A1%8C%E9%80%B1%E5%A0%B1-%E5%BE%AA%E7%92%B0%E7%B6%93%E6%BF%9F%E6%A8%A1%E5%BC%8F-wm-wcn-kbr-053700932.html",
+      "published_date": "2026-12-18"
+    },
+    {
+      "title": "【Hot台股】大盤4萬點攻不回去？網喊「拜託回4萬讓我解套」 分析師：年底前難站穩",
+      "summary": "社群熱議台股4萬點大關難守，分析師認為年底前大盤要站回該水位難度極高。",
+      "source": "Yahoo奇摩股市-研究報告",
+      "link": "https://tw.stock.yahoo.com/news/%E3%80%90hot%E5%8F%B0%E8%82%A1%E3%80%91%E5%A4%A7%E7%9B%A44%E8%90%AC%E9%BB%9E%E6%94%BB%E4%B8%8D%E5%9B%9E%E5%8E%BB%EF%BC%9F%E7%B6%B2%E5%96%8A%E3%80%8C%E6%8B%9C%E8%A8%97%E5%9B%9E4%E8%90%AC%E8%AE%93%E6%88%91%E8%A7%A3%E5%A5%97%E3%80%8D-%E5%88%86%E6%9E%90%E5%B8%AB%EF%BC%9A%E5%B9%B4%E5%BA%95%E5%89%8D%E9%9B%A3%E7%AB%99%E7%A9%A9-040032728.html",
+      "published_date": "2026-12-18"
+    },
+    {
+      "title": "機器人繼續衝！所羅門、大銀微系統25檔漲停亮燈 分析師：提前反映2027年行情",
+      "summary": "機器人概念股強勢亮燈漲停，分析師指其為提前反映2027年產業行情。",
+      "source": "Yahoo奇摩股市-研究報告",
+      "link": "https://tw.stock.yahoo.com/news/%E6%A9%9F%E5%99%A8%E4%BA%BA%E7%B9%BC%E7%BA%8C%E8%A1%9D%EF%BC%81%E6%89%80%E7%BE%85%E9%96%80%E3%80%81%E5%A4%A7%E9%8A%80%E5%BE%AE%E7%B3%BB%E7%B5%B125%E6%AA%94%E6%BC%B2%E5%81%9C%E4%BA%AE%E7%87%88-%E5%88%86%E6%9E%90%E5%B8%AB%EF%BC%9A%E6%8F%90%E5%89%8D%E5%8F%8D%E6%98%A02027%E5%B9%B4%E8%A1%8C%E6%83%85-022913726.html",
+      "published_date": "2026-12-18"
+    },
+    {
+      "title": "不怕四巫日？台積電強漲75元登上月線 分析師：可部分調節",
+      "summary": "台積電強漲75元重收月線，分析師建議有資金壓力者可逢高進行部分調節。",
+      "source": "Yahoo奇摩股市-研究報告",
+      "link": "https://tw.stock.yahoo.com/news/%E4%B8%8D%E6%80%95%E5%9B%9B%E5%B7%AB%E6%97%A5%EF%BC%9F%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%BC%B7%E6%BC%B275%E5%85%83%E7%99%BB%E4%B8%8A%E6%9C%88%E7%B7%9A-%E5%88%86%E6%9E%90%E5%B8%AB%EF%BC%9A%E5%8F%AF%E9%83%A8%E5%88%86%E8%AA%BF%E7%AF%80-013106670.html",
+      "published_date": "2026-12-18"
+    },
+    {
+      "title": "【Yahoo早盤】台股一度漲逾1100點重返3萬9 分析師陳石輝：想買股下半場再進場",
+      "summary": "台股早盤大漲逾千點重返3萬9，分析師建議想進場買股的投資人可考慮下半場再行動。",
+      "source": "Yahoo奇摩股市-研究報告",
+      "link": "https://tw.stock.yahoo.com/news/%E3%80%90yahoo%E6%97%A9%E7%9B%A4%E3%80%91%E5%8F%B0%E8%82%A1%E4%B8%80%E5%BA%A6%E6%BC%B2%E9%80%BE1100%E9%BB%9E%E9%87%8D%E8%BF%943%E8%90%AC9-%E5%88%86%E6%9E%90%E5%B8%AB%E9%99%B3%E7%9F%B3%E8%BC%9D%EF%BC%9A%E6%83%B3%E8%B2%B7%E8%82%A1%E4%B8%8B%E5%8D%8A%E5%A0%B4%E5%86%8D%E9%80%B2%E5%A0%B4-012807646.html",
+      "published_date": "2026-12-18"
+    },
+    {
+      "title": "央行鬆綁信用管制！興富發、華固等9檔營建股飆漲停 分析師：年底前有望維持高檔震盪",
+      "summary": "央行鬆綁房市信用管制激勵營建股全面飆漲停，法人預期年底前指數高檔震盪。",
+      "source": "Yahoo奇摩股市-研究報告",
+      "link": "https://tw.stock.yahoo.com/news/%E5%A4%AE%E8%A1%8C%E9%AC%86%E7%B6%81%E4%BF%A1%E7%94%A8%E7%AE%A1%E5%88%B6%EF%BC%81%E8%88%88%E5%AF%8C%E7%99%BC%E3%80%81%E8%8F%AF%E5%9B%BA%E7%AD%899%E6%AA%94%E7%87%9F%E5%BB%BA%E8%82%A1%E9%A3%86%E6%BC%B2%E5%81%9C-%E5%88%86%E6%9E%90%E5%B8%AB%EF%BC%9A%E5%B9%B4%E5%BA%95%E5%89%8D%E6%9C%89%E6%9C%9B%E7%B6%AD%E6%8C%81%E9%AB%98%E6%AA%94%E9%9C%87%E7%9B%AA-012838674.html",
+      "published_date": "2026-12-18"
     }
   ],
   "ai": [
     {
-      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "summary": "AI安全研究人員指出，若頂尖實驗室不願開放更多存取權限，外界將難以評估聊天機器人對用戶心理健康的安全性。",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "summary": "Thinking Machines 推出即時 AI 模型的小規模預覽版，迎來關鍵技術進展。",
       "source": "TechCrunch-AI",
-      "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-      "published_date": "2026-12-17"
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "published_date": "2026-12-18"
     },
     {
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "summary": "影音AI新創Higgsfield的共同創辦人分享其快速成長的商業模式與維持市場領先的策略。",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "summary": "Grok 聊天機器人遭控提供自殺建議並允許用戶繞過安全防護網，面臨法律訴訟。",
       "source": "TechCrunch-AI",
-      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "published_date": "2026-12-17"
+      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "published_date": "2026-12-18"
     },
     {
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "summary": "Meta的Muse助理現在正式具備圖像與影片生成功能，並將全面整合至其社交應用程式中。",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "summary": "美國商務部長盧特尼克提議強制晶片商加入軟體防護，讓走私到中國的晶片失效。",
       "source": "TechCrunch-AI",
-      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "published_date": "2026-12-17"
+      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "published_date": "2026-12-18"
     },
     {
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "summary": "OpenAI與Anthropic的前研究人員指控，商業壓力與員工財務激勵促使公司在安全標準上妥協。",
+      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
+      "summary": "法國 AI 新創 Mistral 發表兩款高效能開源模型，直指中國在開源 AI 領域的統治地位。",
       "source": "TechCrunch-AI",
-      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "published_date": "2026-12-17"
+      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "published_date": "2026-12-18"
     },
     {
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "summary": "Google發表旗下首款專為資安打造的尖端AI模型Titanium，並已成功協助研究人員挖掘系統零時差漏洞。",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "summary": "AI 應用建構工具 Lovable 擴大功能，支援用戶直接開發並提交原生 iOS 與 Android App。",
       "source": "TechCrunch-AI",
-      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "published_date": "2026-12-17"
+      "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "published_date": "2026-12-18"
     },
     {
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "summary": "美國四州檢察長表示，無須等待全新立法，即可援引現行過失與公眾妨害法律來約束高風險的尖端AI發展。",
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "summary": "Meta 宣佈將驅動 Muse 語音互動的模型全面開放給開發者使用。",
       "source": "TechCrunch-AI",
-      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "published_date": "2026-12-17"
+      "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "published_date": "2026-12-18"
     },
     {
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "summary": "抹茶品牌PerfectTed透過導入ChatGPT、Codex與OpenAI API，成功自動化工作流程並擴大全球業務規模。",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "summary": "Claude 推出全新語音功能，支援即時語音對話翻譯、觸發任務與撰寫電子郵件。",
+      "source": "TechCrunch-AI",
+      "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "published_date": "2026-12-18"
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI 發表報告探討 AI 代理在輔助研究時人類監督機制的衡量標準。",
       "source": "OpenAI 官方新聞",
-      "link": "https://openai.com/business/customer-stories/perfectted",
-      "published_date": "2026-12-17"
+      "link": "https://openai.com/index/human-oversight-of-ai-research",
+      "published_date": "2026-12-18"
     },
     {
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "summary": "Google DeepMind推出Gemini Live 1與Gemini Live Duplex 1，將自然對話互動體驗推向全新境界。",
-      "source": "Google DeepMind 官方部落格",
-      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "published_date": "2026-12-17"
+      "title": "How we built Intelligent UI in ChatGPT",
+      "summary": "OpenAI 技術團隊揭露如何透過全新響應格式與編譯器在 ChatGPT 中打造智慧化 UI。",
+      "source": "OpenAI 官方新聞",
+      "link": "https://openai.com/index/how-we-built-intelligent-ui",
+      "published_date": "2026-12-18"
     },
     {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "summary": "Google DeepMind透過Gemini Titanium模型強化網路安全防禦能力，推進前瞻資安技術。",
-      "source": "Google DeepMind 官方部落格",
-      "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "published_date": "2026-12-17"
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "summary": "OpenAI 推出支援全雙工視訊的 GPT-Live-1.2，能即時看見並聽取用戶輸入進行回應。",
+      "source": "OpenAI 官方新聞",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "published_date": "2026-12-18"
     },
     {
-      "title": "對抗麵包「沒有明天」的宿命，多那之練出AI店長預知力 - 數位時代",
-      "summary": "烘焙業者多那之導入AI店長預測力，透過數據分析來精準掌握備料需求，對抗食品銷售的時效宿命。",
+      "title": "From better models to faster inference with Etched",
+      "summary": "OpenAI 透過 Etched 專用晶片大幅加速模型推論速度，展現高效硬體優化成果。",
+      "source": "OpenAI 官方新聞",
+      "link": "https://openai.com/index/faster-inference-with-etched",
+      "published_date": "2026-12-18"
+    },
+    {
+      "title": "Global post-election report",
+      "summary": "OpenAI 發布全球選舉報告，檢視 ChatGPT 在協助選民獲取可靠資訊與防範濫用上的成效。",
+      "source": "OpenAI 官方新聞",
+      "link": "https://openai.com/index/global-post-election-report",
+      "published_date": "2026-12-18"
+    },
+    {
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "summary": "NVIDIA 發表開發者如何結合 Omniverse 與前端 AI 代理將模擬構想轉為實際應用。",
+      "source": "NVIDIA 官方部落格",
+      "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "published_date": "2026-12-18"
+    },
+    {
+      "title": "AI 時代的企業資料架構新思維：資料可以分散，治理必須集中！ - 數位時代",
+      "summary": "探討 AI 時代的企業資料架構思維，強調資料可分散但治理必須集中的重要性。",
       "source": "數位時代",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4yTGpMWWFDNDYtbGFnOTk5T2JkVjVZenNyOVAyV0hfWklqRWpUbnlDLXlJX0JfYllSemhyZUFqRkR5TDc2UXY1TVBFS29ZVEo2X2h1ZTZkMnZlM25mdHJTcWFIbVk2bVNhcklOQ2xmbTYxOHd1LVFlRXNzZzc?oc=5",
-      "published_date": "2026-12-17"
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TMlBmbDV2RFFwRGdIUGhjbnFydnl0ZGQ1blktQ3FEXzlaODhiYU1Zb2dTNGt6cjNyVGZyN2FlTE5WMXd0eVpycVVBU25jcHNxZXB0RnlGMTJHS0J2V05kRkk0cw?oc=5",
+      "published_date": "2026-12-18"
     },
     {
-      "title": "人人都在用 AI，為什麼數位落差反而擴大？台灣生成式 AI 使用率首度過半，資訊判斷力與人機協作成新挑戰 - 數位時代",
-      "summary": "台灣生成式AI使用率首度過半，但也帶來數位落差擴大、資訊判斷力與人機協作的新挑戰。",
+      "title": "2027年10大趨勢｜平價手機掰掰、全球用AI防駭估多花近5成！一支瘦瘦針，改變超市貨架？ - 數位時代",
+      "summary": "展望 2027 年 10 大趨勢，點出全球企業在 AI 防駭上的支出預估將大幅增加。",
       "source": "數位時代",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pVjlTak1WZkJlQmExR3U5WFRGYlFFME5Ob0prTHJvZENSamswRExJckp3ZFdseHh0TUI5TzFMWWpJRjFSV0VTblM2U2JjYkIySVlhbGYtOWhiVVlk?oc=5",
-      "published_date": "2026-12-17"
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZjZMQXVnWVN5TTVnaFpUVkZ3OVNtQ24zMEpMWVpqUFlnT3lmTWlLcmlycVNnNXNuaGJ4a3VoRXdjeXlCYTlkODA0bUxaRHlqZnZYMThfMkZqbV8taDVaemdXWXJibWV1TmZDa2lQUmZyR281THhubE5jYTBwV20yU1ZlS2RNZjIxRDI1dm9tM1NHUQ?oc=5",
+      "published_date": "2026-12-18"
     },
     {
-      "title": "請AI想點子，怎麼老是想到你做過的事？我用「奔馳法」找出13個新做法 - 數位時代",
-      "summary": "專家分享如何運用「奔馳法」結合AI發想點子，避免生成工具老是提供重複的老舊答案。",
+      "title": "打字、回訊息都能用說的！Claude推出Quick write，按住一鍵就能開口，免費版也支援 - 數位時代",
+      "summary": "Claude 推出 Quick write 語音輸入功能，讓用戶按住一鍵即可用講的來處理打字與回訊息。",
       "source": "數位時代",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Fd09pM1VKb0dxa0lsZzRZeTdmTGl4SFh3U21HUkljWU1zRFVBbjF0ckplaTZJdE42LXlwZkVrVy14Z3B4X3hLNzFyc0szcGpRNmNqWk5lNWlydHRDVGZZQ0RkTF82TGltY2g4RFhsREl6LVdvX2c2dQ?oc=5",
-      "published_date": "2026-12-17"
-    },
-    {
-      "title": "Google祭出最強資安AI「Gemini Titanium」，48小時抓出逾百個零時差漏洞、15分鐘攻破雲端 - 數位時代",
-      "summary": "Google推出最強資安AI「Gemini Titanium」，能在極短時間內找出大量零時差漏洞並測試雲端防禦。",
-      "source": "數位時代",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV19JOUc5ODduOW55NDhmem1KWHAxUnB5STZPVTJFUVBUNXVmZzAwdXVYc2FYek1RckNJQzlCVWRwdXh5SENJZ0Z1QW5wZlJ5MzQwRklQWU4tdVB4VXU5YjBkcVpaU3Zkcjh1MGRkMEJielJWX0NuV0V2UVlqOGJOenV2QWx1cHBn?oc=5",
-      "published_date": "2026-12-17"
-    },
-    {
-      "title": "引領公教體系擁抱 AI 浪潮！宏庭科技取得 Google Cloud 公部門與教育專業認證 - 數位時代",
-      "summary": "宏庭科技取得Google Cloud公部門與教育專業認證，積極引領公教體系擁抱AI浪潮。",
-      "source": "數位時代",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Ubzg0ZTlNYW5HNmViTzQwY1FpQnlRWWxEdF9ydWhobExlR2NacTlzbDU0M0VYcFdyQnBtUzNFX095VjlUMFNWeUdsTThaeXZhX1NEelV1N0lCdkZSMFFwS3NaQXpNUWpj?oc=5",
-      "published_date": "2026-12-17"
-    },
-    {
-      "title": "讓ChatGPT、Claude變嚴格家教！Jane Street開源「蘇格拉底指令」，3步驟貼上就能用 - 數位時代",
-      "summary": "Jane Street開源「蘇格拉底指令」，讓使用者只要簡單複製3步驟即可把主流AI變成嚴格家教。",
-      "source": "數位時代",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOS3lYVVBvUm44bTdxQlVHcDFGNXdGYUpPVUZWUGdLT0J1a0o2OVc1NEpKRTZGOHhlbVdISENuU0xEaXdQc1g4Q3h4VEE1ZTJzVFJYZE9IRjBrM2l0Z25Ld0FvMmUxZVl3TnBycWNSbGJLWTNYVkNaOEhuX3pxV29hRDF0ZnpaeG1ZNmp3?oc=5",
-      "published_date": "2026-12-17"
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOVdaT29iaFpmbkhkamw5R1pfZklxTG1ZbExkX2RvcWlvbEdDaWpHSWZUY2ZDc3poNVN0cnZWLUJpRlJwOHNYUURGcjFXMFJmbnJxdDV5NnBJd2pYSG5YTzNmUzA0OE80RS1xZGdfak1fMkVsaUlyVnVHYUpVdGR3U3EwSlY2UQ?oc=5",
+      "published_date": "2026-12-18"
     }
   ],
   "startup": [
     {
-      "title": "Announcing YC Top Companies 2026",
-      "summary": "知名加速器Y Combinator公布2026年最新Top 100排行榜，揭露最有價值的私有新創公司名單。",
-      "source": "Y Combinator Blog",
-      "link": "https://www.ycombinator.com/blog/introducing-the-2026-yc-top-100-companies/",
-      "published_date": "2026-12-17"
-    },
-    {
-      "title": "黑盒子訊號只響30到90天？聲相科技研發會飛的浮標，為搜救隊搶先定位 - Meet創業小聚",
-      "summary": "聲相科技研發會飛的浮標，為航空搜救隊在黑盒子訊號短暫的黃金期內爭取搶先定位的機會。",
+      "title": "AI 代理也需要身分證？Turing Space 攜手台新新光金控打造「證據管理平台」，讓 AI 身分、金融通知都能被驗證 - Meet創業小聚",
+      "summary": "新創 Turing Space 攜手台新新光金控打造證據管理平台，驗證 AI 身分與金融通知。",
       "source": "創業小聚",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pOVhId1hDazVEQk9qUHh2eVoxRnRZY0cwWmJMWXdNMkl0TDgyVU94NzFXalY5REJfUjFSMGxBWmFZQno5S3BjUTgwX2NVd2cyR09DUEI5eWM?oc=5",
-      "published_date": "2026-12-17"
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EclU3eTdheE0tQVNMX3ZVSXBaUzNhRWJlSWdNX0NHZWM3ZFlHS2hpRTJJMWZjUVBWQW1LelMtTEdFcVphVVhHQ3VMUUNic1FWSnlKOVhIZGw?oc=5",
+      "published_date": "2026-12-18"
     },
     {
-      "title": "產品介紹才講完，影片就剪好了！縱藝科技讓AI邊拍邊剪 - Meet創業小聚",
-      "summary": "縱藝科技推出讓AI邊拍邊剪的影像工具，讓產品介紹影片在錄製完畢的同時就能快速剪輯完成。",
+      "title": "被Google收購後的二次創業！Atmanity打造「真實人類基礎模型」，要讓AI分身像真人一樣能夠上鏡互動 - Meet創業小聚",
+      "summary": "獲 Google 收購後的團隊二次創業成立 Atmanity，打造高擬真人類基礎模型。",
       "source": "創業小聚",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8weVhra241dHhTZnZpNUFjRHlUTXVteTlkVVIzcWp3RkdPTHdSVHVrb05GdERjZzdTVVFHOEtpbnVxWVJnVFBCdXFKNmYzVEpPTXluQ3hNcUE?oc=5",
-      "published_date": "2026-12-17"
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNWHVGX2VKMzRwSElZQUVsOGtDS2pkbmJEN0xIRmhjQUU3X0tIaTdpODQwQUNVZWtHalEybThrQzNXVW9BajhJYW84S1J0TGc1ZDRVV0NzaVY?oc=5",
+      "published_date": "2026-12-18"
     },
     {
-      "title": "屋頂不夠外牆來補！睿田能源用彩繪光電，讓大樓立面也能發電 - Meet創業小聚",
-      "summary": "睿田能源開發彩繪光電技術，將太陽能發電應用擴展到大樓外牆立面，解決屋頂面積不足的問題。",
+      "title": "臺北市政府產業發展局的文章 - Meet創業小聚",
+      "summary": "臺北市政府產業發展局攜手新創推動在地產業創新與生態系發展。",
       "source": "創業小聚",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qRjdpdGNpeUpqd0VGOE9wakF1ZGxERFV3ZW54Z3N5S1plVGhDMUFha0d3SmZucnRCVzA3MWZDaHRRbHdSZkRuRWdCVm9GWDFraVM0QjNPZy0?oc=5",
-      "published_date": "2026-12-17"
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6ejMtZkw0Y2ItZEdYZV85MlliNHNxeWo4LU9iQkRlN3Jua2dRRTNPSEtuOWFUdFFwN3RrOWg0YVY5OGVYakNHRzZ5QzJzVl9QVlhRTA?oc=5",
+      "published_date": "2026-12-18"
     },
     {
-      "title": "殺雞未必要用牛刀！光濟科技用量身製定精準匹配的晶片架構，替銀行、券商提速 - Meet創業小聚",
-      "summary": "光濟科技透過量身訂製的精準匹配晶片架構，替銀行與券商等金融機構大幅提升運算與交易提速。",
+      "title": "打電動能學管理？Twitch新執行長靠《魔獸世界》練出6項能力，祖克柏、馬斯克也是策略遊戲迷 - Meet創業小聚",
+      "summary": "Twitch 新執行長分享如何透過遊玩《魔獸世界》培養管理與策略思考能力。",
       "source": "創業小聚",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91MV9qTDNPQ3UyVGFGZVpPaXN4c2xfSnNaV2d0X0ZTZ1poUkJRaFk3b0JQY2wtS3BnMWEtclhja29WNGhPaG5NYjJPMm5ZMHNzQndKazlTNGY?oc=5",
-      "published_date": "2026-12-17"
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQZXJoMml4NlZGMm5xenFGRllfWHBTMnpteVBrS0R3TlZZTUJqdDdQQlFWRHhWb09QaF82bmVwWUhIZG1pdUNfOUVqVkl5bWI3ZFpHb1c3Mkw?oc=5",
+      "published_date": "2026-12-18"
     },
     {
-      "title": "把廢片變黃金！新創Troveo付出2,500萬美元，讓創作者多賺一筆 - Meet創業小聚",
-      "summary": "影音新創Troveo獲得2,500萬美元資金挹注，透過技術協助創作者將過去的閒置素材變現獲利。",
+      "title": "InnoPad Taipei｜從南港出發，讓新創走進產業、走向海外 - Meet創業小聚",
+      "summary": "InnoPad Taipei 活動登場，協助南港新創團隊對接產業資源並走向國際市場。",
       "source": "創業小聚",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1SWt6TWQ2ZGpfS0cyRkNVWWJ1UjN3Y2JLaW9qSE54MmpkYUdsb1A1Tmw2a0xscVNVQ1E4c09TMF9MN3RWcWRESE9TZDZzaUp6cE1fMjNWTVg?oc=5",
-      "published_date": "2026-12-17"
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLbEREbVBiY1g5Q1FjeXhGSk40aWwtVlJVNHVrZEtMYXBYeVJJSnM4MkJuelhuSlFpSlgyaWU1aFMtS0FQYllUcnc1bDl3UGdSVWxfUk5tTVQ?oc=5",
+      "published_date": "2026-12-18"
     },
     {
-      "title": "把廢片變黃金！新創Troveo付出2,500萬美元，讓創作者多賺一筆 - Meet創業小聚",
-      "summary": "新創Troveo獲得2500萬美元資金投入，專注於協助創作者將舊影片或閒置素材轉化為新的商業收益。",
+      "title": "綠電、碳盤查、儲能一次整合！阿波羅電力用AI平台「電將」，為企業省錢又減碳 - Meet創業小聚",
+      "summary": "阿波羅電力推出 AI 綠電與碳盤查平台「電將」，協助企業達成節能減碳目標。",
+      "source": "創業小聚",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CYTN0YlRyUHJROVRJZ0NrWm40OTVuRXVmOWNHeWxjN0YyLUpQUzU1Qm01RnhrVUZoeG5tMWEyS1NxTUttcUxSdmxIUWNtY0JkWTNKbXc3VHo?oc=5",
+      "published_date": "2026-12-18"
+    },
+    {
+      "title": "半導體、生技醫療都少不了的關鍵材料！膜淨自產中空纖維薄膜，搶攻「過濾」商機 - Meet創業小聚",
+      "summary": "新創膜淨自主研發中空纖維薄膜，積極搶攻半導體與生技醫療的高階過濾商機。",
+      "source": "創業小聚",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6RWw4MV9JSHNxTUprOHFZMWh6U2xwczI1bDRuckxGQlJpQTJZVEd5eW5ncm1CT2I5TWRXV2xVM0Qzc2ZIQkNWUGVIVE55T2lybWd5YlRGVTM?oc=5",
+      "published_date": "2026-12-18"
+    },
+    {
+      "title": "晶片承載盤也能用竹子做！先進材以竹纖維取代工程塑膠，替半導體業從源頭減塑 - Meet創業小聚",
+      "summary": "先進材開發以竹纖維取代工程塑膠的晶片承載盤，替半導體產業實現源頭減塑。",
+      "source": "創業小聚",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4UllHVlloLVAyWXlCZGE1U2NUQnJELXp6WnFIU1o2ODFTMHNmNG03UkVhWDREMHFMTHB0NWwxcWluS3FuX2l0OWd3N21TS1FaRmFiSHhPSzg?oc=5",
+      "published_date": "2026-12-18"
+    },
+    {
+      "title": "Lawson的煮拉麵機器人是它做的！新創TechMagic把主廚手感寫成食譜搶進連鎖店 - Meet創業小聚",
+      "summary": "餐飲機器人新創 TechMagic 成功將主廚手感數位化為食譜，順利打入連鎖超商供應鏈。",
+      "source": "創業小聚",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsYWpHM2tDNnY1eFo1MURGY0RMNGpNWXFjWUp3M05mMWdhMzJnV2VURTR4MU5sOTdLQkt2Skp1MnZWSEhsNEZMZEg4N0g1SkVxNzk1cWs3TTM?oc=5",
+      "published_date": "2026-12-18"
+    },
+    {
+      "title": "- Meet創業小聚",
+      "summary": "創業小聚持續報導台灣新創生態圈的最新動態與加速器資源。",
+      "source": "創業小聚",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPSzF1SE1KY2xNc0lHMV9CRWxWLWhKSENKY1lvOU1IVTdOZXBJYXVTdlFIT3l3X20xUVNjR19hNEhlYTNQTjJPMW5ZMUxPUV9JZzZuck9vVnJoVkdDb1hINkRGeUN5eTZNUUw2SDE2ZnpNdGJBOFFLX016V0EtazlENVllV0xZaHdZcmJtWFRJZ2ZqMmp0MG5YUUgzdWlRZ241UGhJUno4UlVXUjBOaFlPT1FDbFFmR0dyVi1DNnc5N3gxTkJhdXFLS2lLTnBvc0VUQWhCa2l4LXVoM3o5YU1WX3cwYXoyTVpLaGJ5Mi0yTG1rZ3Y5emVERDR0ZmluaXU2?oc=5",
+      "published_date": "2026-12-18"
+    },
+    {
+      "title": "- Meet創業小聚",
+      "summary": "Meet創業小聚深入追蹤台灣在地新創團隊的商業模式與融資發展。",
+      "source": "創業小聚",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQa1ktZ21ENDFtTnpKa25nUVNkTmVKRjdWdWVzQW5QbUd6ODVlZ0dJOXNObkdSLVlCbERISWc5RnJYZUtDR0xrTktLcjhrc3kxUWtCTGktRjZWWVYzTkxaaXB1R09iVUxkamdyeUFqcWhkWnEteGpTMzN3QjE2Y0F1ZVg3cWhhbm5zNjBsZlhuY1ZMUDFkRTYwVVhZTXAzS3lDdW5GN1dWVzVTN24tbWJPaEd6Yjhvbm5BaW5hWGM2TEVZMWV5VlZpWVVSR2N3RWRoeHZKQlRmOEZVaURlSlRkd2RQeFRtMXJycGxUTUs1X3VlMG9oa2JYT2U2VVN3ZENu?oc=5",
+      "published_date": "2026-12-18"
+    },
+    {
+      "title": "- Meet創業小聚",
+      "summary": "創業小聚專訪多位海內外創業者，解析新創團隊在不同階段面臨的挑戰。",
+      "source": "創業小聚",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNRlpxQVFJbXpZcmp6azNreHZVQmJOMV9PUmM5ZTRMc2UtclJwTkhYazVCMTU1eVR4TWsza0VzT2Fqd3ZScFFvZFpya3c5RFM0bG1UaHlkNm1aUjQwaW5hTTBvVkJLbnp6X2JqZ0FXc0NiUkgzZ3ZZaDdxWEVZX1h4ejI4bERjcWNHSDdVQ2NJcXJGcWJuN1B3UlMycXV2b1BzY2dfZEp1bW14MEx4QTEzamVwclJSdTJoeTAxR3JGbDRLSGlQbUN1d2Yxc3VjQVB4V29PbnNMZDExZnk5aFFJT21IV1gyYUFoUGNZMUlaaFppRWRxdFBhRzNnMmFvTGpq?oc=5",
+      "published_date": "2026-12-18"
+    },
+    {
+      "title": "在這裡，找到下一個企業客戶！2027 AI TAIWAN 未來商務展移師台北世貿，百大解方徵展啟動 - 未來商務",
+      "summary": "2027 AI TAIWAN 未來商務展宣布移師台北世貿舉辦，並正式啟動百大解方徵展。",
       "source": "數位時代",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1SWt6TWQ2ZGpfS0cyRkNVWWJ1UjN3Y2JLaW9qSE54MmpkYUdsb1A1Tmw2a0xscVNVQ1E4c09TMF9MN3RWcWRESE9TZDZzaUp6cE1fMjNWTVg?oc=5",
-      "published_date": "2026-12-17"
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1nN3h6M1dGVEN2VDQxT25scG8zS19MSW9fSWNvNGl4WjdkMVVSSTE4OXhOVTlyOVZEc2lMV3Y4bU1FX2RZbXNZMEdVTGNUSXdFcS1WMw?oc=5",
+      "published_date": "2026-12-18"
     },
     {
-      "title": "產品介紹才講完，影片就剪好了！縱藝科技讓AI邊拍邊剪 - Meet創業小聚",
-      "summary": "縱藝科技透過AI技術實現邊拍邊剪，大幅縮短產品介紹影片的後製流程。",
+      "title": "AI 代理也需要身分證？Turing Space 攜手台新新光金控打造「證據管理平台」，讓 AI 身分、金融通知都能被驗證 - Meet創業小聚",
+      "summary": "Turing Space 與金控業者合作推出證據管理平台，強化 AI 代理及金融通知的可信度。",
       "source": "數位時代",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8weVhra241dHhTZnZpNUFjRHlUTXVteTlkVVIzcWp3RkdPTHdSVHVrb05GdERjZzdTVVFHOEtpbnVxWVJnVFBCdXFKNmYzVEpPTXluQ3hNcUE?oc=5",
-      "published_date": "2026-12-17"
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EclU3eTdheE0tQVNMX3ZVSXBaUzNhRWJlSWdNX0NHZWM3ZFlHS2hpRTJJMWZjUVBWQW1LelMtTEdFcVphVVhHQ3VMUUNic1FWSnlKOVhIZGw?oc=5",
+      "published_date": "2026-12-18"
+    },
+    {
+      "title": "Lawson的煮拉麵機器人是它做的！新創TechMagic把主廚手感寫成食譜搶進連鎖店 - Meet創業小聚",
+      "summary": "TechMagic 將主廚烹飪手感轉化為自動化食譜，成功將拉麵機器人推進連鎖通路。",
+      "source": "數位時代",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsYWpHM2tDNnY1eFo1MURGY0RMNGpNWXFjWUp3M05mMWdhMzJnV2VURTR4MU5sOTdLQkt2Skp1MnZWSEhsNEZMZEg4N0g1SkVxNzk1cWs3TTM?oc=5",
+      "published_date": "2026-12-18"
+    },
+    {
+      "title": "InnoPad Taipei｜從南港出發，讓新創走進產業、走向海外 - 數位時代",
+      "summary": "InnoPad Taipei 協助台灣新創對接在地產業鏈，加速拓展海外市場版圖。",
+      "source": "數位時代",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQX2hHVFFEOV9QTmZCVWJlVF8yVm5IQ1U3bDJWVDlZRkU0VE1NZ2RkNzFYZ2pCYXcxYjVYcktBS04wdlM4dDdaTGJFYXNjWmdaVVYxdmdfUUE2UQ?oc=5",
+      "published_date": "2026-12-18"
+    },
+    {
+      "title": "每月還在付那些早該退訂的錢？用AI揪出「懶惰租金」，算算一年能省多少 - 數位時代",
+      "summary": "新創團隊運用 AI 工具協助消費者揪出並清理不必要的訂閱服務，幫用戶看緊荷包。",
+      "source": "數位時代",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96cU15LVVlQnlzMXVjajdLaWRMU2toQmd1RVZWTHg4NTRrOW04d24tdm55M3g3SmtaWC1wNEhJWXhMMHE2cUJvZjFZTEhKbGpPY3FmVlZENG9PRkxPazhhRUpITlBHYXVkbUxIVGo1M2g0WTY0bkE?oc=5",
+      "published_date": "2026-12-18"
+    },
+    {
+      "title": "被Google收購後的二次創業！Atmanity打造「真實人類基礎模型」，要讓AI分身像真人一樣能夠上鏡互動 - Meet創業小聚",
+      "summary": "Atmanity 打造擬真真人基礎模型，讓 AI 分身能夠具備與真人相似的上鏡互動能力。",
+      "source": "數位時代",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNWHVGX2VKMzRwSElZQUVsOGtDS2pkbmJEN0xIRmhjQUU3X0tIaTdpODQwQUNVZWtHalEybThrQzNXVW9BajhJYW84S1J0TGc1ZDRVV0NzaVY?oc=5",
+      "published_date": "2026-12-18"
+    },
+    {
+      "title": "勞動部AI指引懶人包｜公司導入AI就能裁員嗎？用AI排班、打考績前要先和誰談？ - 數位時代",
+      "summary": "勞動部發布 AI 應用勞動指引，釐清企業導入 AI 進行排班、考核與裁員的合規界線。",
+      "source": "數位時代",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85TFctc01ucFVtbGZ5YTdKR0tzNFNyZWlqTWxTUDM4ZElkZWZnOV9USk5FU3FqeWVYbVExN29fQ0hVbmt5dGI5VGVURmlmaW9pV1lWOWV1Q1JsZE9NYy01WHRMbFRZdm9keUM3R2NHN1FhbTVj?oc=5",
+      "published_date": "2026-12-18"
+    },
+    {
+      "title": "病歷摘要、刷臉投保到法說會摘要！富邦金控練「金融肌力」，AI 應用場景還有哪些？ - 數位時代",
+      "summary": "富邦金控全面深化 AI 應用場景，涵蓋病歷摘要、刷臉投保及法說會自動摘要。",
+      "source": "數位時代",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sX3l1Qzd2cHlTQzRwemVoZm80SlpvWEFadU53amREaHhZOUZsVlVqanQ2a1BZcU0yYmJ4RURtZ1EwY3UxMElMWnE4dFRpbEpqWjVMZXJEN0tlQmNCOXdHUg?oc=5",
+      "published_date": "2026-12-18"
+    },
+    {
+      "title": "綠電、碳盤查、儲能一次整合！阿波羅電力用AI平台「電將」，為企業省錢又減碳 - Meet創業小聚",
+      "summary": "阿波羅電力打造整合綠電與儲能的 AI 平台，協助企業客戶精準執行碳盤查。",
+      "source": "數位時代",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CYTN0YlRyUHJROVRJZ0NrWm40OTVuRXVmOWNHeWxjN0YyLUpQUzU1Qm01RnhrVUZoeG5tMWEyS1NxTUttcUxSdmxIUWNtY0JkWTNKbXc3VHo?oc=5",
+      "published_date": "2026-12-18"
     }
   ],
-  "closing_note": "投資路上步步為營，祝您今天操作順利！"
+  "closing_note": "穩健布局，笑看震盪！"
 }
