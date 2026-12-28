@@ -1,219 +1,177 @@
 {
-  "greeting": "早安！假期氣氛濃厚，但科技動態依然精彩，一起來看看今天的重點吧！",
+  "greeting": "早安！新的一週開始，台股重返3萬8千點後迎來獲利驗證期，我們一起來掌握今天的市場焦點。",
   "taiwan_stocks": {
     "night_futures_note": "今日無夜盤資料，建議至台灣期貨交易所官網查看",
-    "top_volume_note": "主動中信台灣收益（00406A）成交量最大，達5.7億股，收在6.02元。",
-    "hot_sector_note": "特選大蘋果報酬正向兩倍指數表現最亮眼，漲幅達6.47%。",
+    "top_volume_note": "主動中信台灣收益成交量最大，達5.7億股。",
+    "hot_sector_note": "特選大蘋果報酬正向兩倍指數表現最強，漲幅達6.47%。",
     "news": [
       {
-        "title": "2027年全球科技產業展望：九份重磅研報背後的共識與分歧| 科技 - 鉅亨號",
-        "summary": "探討2027年全球科技產業展望，分析九份重磅研報中的共識與分歧點。",
-        "source": "鉅亨網-科技產業",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PTkFIeW96c1lqYnhyWnZOalptcldSSEF5OU8wLXJ0MGhDVkVRdnlicTR6WENDd0tEZTVkb3VFS0JkTE1Rbk5ZXw?oc=5",
-        "published_date": "2026-12-26"
+        "title": "台股重返3萬8後停看聽！2027年迎獲利驗證期 AI延伸商機、高息防禦成焦點 - 鉅亨網",
+        "summary": "台股重返3萬8千點後進入停看聽階段，2027年將迎來獲利驗證，AI延伸商機與高息防禦為盤面焦點。",
+        "source": "鉅亨網-台股個股",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MazNKdERoRHRpNjFnRjFPMDF3bjAzQXp6QUR3N3BlcEVHaUVHV3Y0NWhua014U1dmNEJzaFlESW1aQ3RtakdncERQMFZWczQ?oc=5",
+        "published_date": "2026-12-27"
       },
       {
-        "title": "2027年全球科技產業展望：九份重磅研報背後的共識與分歧 - 鉅亨號",
-        "summary": "深入剖析2027年全球科技產業發展趨勢，點出各大機構的預測共識與分歧。",
+        "title": "全球科技與政治交織影響市場，AI需求激增推動晶圓代工成長和ETF投資熱潮 - 鉅亨網",
+        "summary": "全球科技與政治動態交織，強勁的AI需求推動晶圓代工成長，並同步帶動ETF投資熱潮。",
         "source": "鉅亨網-科技產業",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1FclNxWlpuM2tGWTNUVldPVlNwTWdaVEQyd2NpZEZfeTA2QjQ2czNxTXlEd0JKLWQzQk1JbFFtak5oMG1SLUpxWlpNOTNSUQ?oc=5",
-        "published_date": "2026-12-26"
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mSEVmT0dZcDVDcV9hb1pfMUxpMklGNVdwekRqWkpjSmFBOEFtd1lWZnNISGFMemdPZXZCTU5QUHY4VkJudFB0V09qWnVNZEg0V2pV?oc=5",
+        "published_date": "2026-12-27"
       },
       {
-        "title": "載入AI史冊的2026年：Agent元年、Anthropic逆襲、黃仁勳風波與科技大突破| 美股 - 鉅亨號",
-        "summary": "回顧2026年AI大突破、Agent元年及Anthropic逆襲等關鍵科技史事。",
+        "title": "美國擴大科技出口限制，AI晶片需求激增引發供應鏈變革及市場競爭重塑 - 鉅亨網",
+        "summary": "美國擴大科技出口限制，使AI晶片需求激增，進一步引發供應鏈變革及市場競爭重塑。",
         "source": "鉅亨網-科技產業",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5PMUZYYkE5VFB2TXk1U1Byb25kRFRMYmoyTmdmRUlqTW0yUnFBalduWjJoeDBQYXl2VzBGcW0tTHNzZ3NFX0h3dw?oc=5",
-        "published_date": "2026-12-26"
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBINWgydjQ4ZlhfZ2tWbWEwOGxCWVRVQkJlZkVYUHI3MjZWRHhCcVZoSXVSd2l6eHRJckFFNzUtcjhLeHRQeGpGc0lzenlFWGl4a29j?oc=5",
+        "published_date": "2026-12-27"
       },
       {
-        "title": "2026年AI行業加速邁入Agent時代，Anthropic崛起成年度最大科技事件 - 鉅亨網",
-        "summary": "2026年AI加速邁入Agent時代，Anthropic崛起成為年度最大科技焦點。",
+        "title": "台股市場動態：AI技術推動產業成長，ETF投資興起，無人機市場蓄勢待發 - 鉅亨網",
+        "summary": "台股市場持續受AI技術推動成長，ETF投資興起，同時無人機市場也蓄勢待發。",
         "source": "鉅亨網-科技產業",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1aXdSTl8tNjJfMHRfRzBFYy0zcUlRdjVQeXZWX1pvejhxVVBmaXBJdWpKaEZ3d0dXQ3EtamhTYk1WUVQ4Z1ZDdVNwbXhYbFA0Tkgw?oc=5",
-        "published_date": "2026-12-26"
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQek1hYjJTa1Q2em1rZ2R6cWtIQ2czTVV6TWhiQ2tKVktPM1hPUHFTRkZfQmR5THBoUDRyQnZ4R0hXQnhaQlJvZlkwd2RpNC12NGxN?oc=5",
+        "published_date": "2026-12-27"
       },
       {
-        "title": "2027年科技圈的“第一場大戲” - 鉅亨號",
-        "summary": "前瞻2027年科技圈即將上演的第一場重頭戲與產業變革。",
+        "title": "台股市場掀起AI熱潮，ETF投資增長無人機產業蓄勢待發 - 鉅亨網",
+        "summary": "台股掀起AI熱潮，ETF投資規模持續增長，無人機產業的前景也備受市場看好。",
         "source": "鉅亨網-科技產業",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBjanBUdHc2TVNrUlFCNzl6aF9oaG1oRlR3TU04OWhTZ1FrNkt6bURaSXlYOHMzc01kWl84SVdoZzluNGVhODFKUw?oc=5",
-        "published_date": "2026-12-26"
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vRndiR2Eyd0FqZzhVc2kxaTIyV2RsRmd3YWxidkxqVzduVFV2TjF3aExUNi1hQW1GVlVGN2c1X2VGSUttc1JQQjhkQW1iU2ZoLTdR?oc=5",
+        "published_date": "2026-12-27"
       },
       {
-        "title": "量子科技，業績增長的8家公司（最新） - 鉅亨號",
-        "summary": "盤點量子科技領域中，具備實際業績增長潛力的8家最新代表公司。",
+        "title": "AI驅動下的台股成長：ETF熱潮與無人機市場前景看好 - 鉅亨網",
+        "summary": "在AI強勁驅動下，台股成長動能延續，ETF熱潮與無人機市場前景皆相當樂觀。",
         "source": "鉅亨網-科技產業",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBSYnlCT05GSElhS0w2OWh6a1hjTmtlMEYtOVNzdVJRMFptNmVFUy1KbGpvWHAwTi04MFR5V1VSN00zUXd2S29VVw?oc=5",
-        "published_date": "2026-12-26"
-      },
-      {
-        "title": "CES 2027前瞻：全球AI的下半場，中國硬體站上C位 - 鉅亨號",
-        "summary": "預告CES 2027將是全球AI下半場關鍵，中國硬體實力正站上C位。",
-        "source": "鉅亨網-科技產業",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBtTjFheTFpVUxIc3ZUbHpTTU93dHhpcHdsNVdHNXBiWnRZWTltUjR3MmpiTElmb29nTDVEdFNJcl9JWUE5NTZhTQ?oc=5",
-        "published_date": "2026-12-26"
-      },
-      {
-        "title": "台積電還能再擴張？龔明鑫曝魏哲家「吃光桌上食物」超狂策略：對手永遠追不上 - 鉅亨網",
-        "summary": "龔明鑫透露魏哲家「吃光桌上食物」的超狂擴張策略，鞏固台積電領先地位。",
-        "source": "鉅亨網-科技產業",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5fTXBkeS1pVjE5MkhMUE4yby1HWEx2YldxOW1JcDVhLXVFcUZHNzlpZFdELTlUMzFfd2RjQ1NhTVNSRkRQSGVHckVLRF9kVVU?oc=5",
-        "published_date": "2026-12-26"
-      },
-      {
-        "title": "美國出口管制法案引發市場擔憂，科技股波動與供應鏈風險加劇 - 鉅亨網",
-        "summary": "美國出口管制法案引發市場擔憂，加劇科技股波動與供應鏈風險。",
-        "source": "鉅亨網-科技產業",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzalBJQUh6SGtRQTNCVnVYaWRBS016ajVubGgwZ3htVTRWWUdmWnlYaG1laW1sS1ZCeXZITEdRTTN2SmpTd3hIbmpZQTk3SlBKaFZv?oc=5",
-        "published_date": "2026-12-26"
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HMnJxSzdJczRXVFNDWG5leTgyNGhGajR5SWdiNUp1VnllRXRrcGlFMnJQYldrRXVxaWQ2am8tSl9SaW9nTTBPTlJrLUN0T3c0OWgw?oc=5",
+        "published_date": "2026-12-27"
       }
     ]
   },
   "us_stocks": {
-    "market_summary": "美股受通膨數據高於預期與利率走升挑戰影響，標普500與那斯達克指數近期陷入修正區間。",
-    "tsm_adr_note": "台積電ADR自高點回落逾28%，不過高層近期接連出手買進自家股票展現信心。",
+    "market_summary": "美股市場持續聚焦AI技術發展與供應鏈韌性，投資人需密切留意出口管制等潛在地緣政治挑戰。",
+    "tsm_adr_note": "台積電ADR受惠於全球強勁的AI晶片需求與晶圓代工成長動能，走勢持穩。",
     "news": [
       {
-        "title": "輝達市占率恐降至50%、OpenAI將換帥？矽谷投資人預測2027年AI 20大趨勢",
-        "summary": "矽谷投資人預測2027年AI大趨勢，涵蓋輝達市佔變化、OpenAI動向與企業應用轉型。",
-        "source": "Yahoo奇摩股市-國際財經",
-        "link": "https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E5%B8%82%E5%8D%A0%E7%8E%87%E6%81%90%E9%99%8D%E8%87%B350-openai%E5%B0%87%E6%8F%9B%E5%B8%A5-%E7%9F%BD%E8%B0%B7%E6%8A%95%E8%B3%87%E4%BA%BA%E9%A0%90%E6%B8%AC2027%E5%B9%B4ai-20%E5%A4%A7%E8%B6%A8%E5%8B%A2-131002293.html",
-        "published_date": "2026-12-26"
+        "title": "全球AI產業緊張加劇，科技發展與地緣政治交織影響市場未來走向 - 鉅亨網",
+        "summary": "全球AI產業緊張情勢加劇，科技發展與地緣政治交織，成為影響市場未來走向的關鍵。",
+        "source": "鉅亨網-科技產業",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Ubjlnb2xQaXZfZnFuSEdfdUxaYnhoTnA4bjdPOWJqQTNZRW9rekhITEJBMDJkUHRFd2F2T2ZRT3pXZlVaMFpxbktQX3hQVUk?oc=5",
+        "published_date": "2026-12-27"
       },
       {
-        "title": "台積電ADR高點重挫逾28%！副總出手買進、另一副總配偶也加碼　兩筆合砸逾560萬元",
-        "summary": "台積電ADR自高點拉回逾28%，副總裁與配偶近期砸重金加碼買進。",
-        "source": "Yahoo奇摩股市-國際財經",
-        "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E9%AB%98%E9%BB%9E%E9%87%8D%E6%8C%AB%E9%80%BE28-%E5%89%AF%E7%B8%BD%E5%87%BA%E6%89%8B%E8%B2%B7%E9%80%B2-%E5%8F%A6-%E5%89%AF%E7%B8%BD%E9%85%8D%E5%81%B6%E4%B9%9F%E5%8A%A0%E7%A2%BC-%E5%85%A9%E7%AD%86%E5%90%88%E7%A0%B8%E9%80%BE560%E8%90%AC%E5%85%83-125000616.html",
-        "published_date": "2026-12-26"
+        "title": "全球AI與半導體市場面臨倫理挑戰與技術創新機遇，供應鏈動盪加劇 - 鉅亨網",
+        "summary": "全球AI與半導體市場面臨倫理挑戰與技術創新機遇，供應鏈的動盪情況也隨之加劇。",
+        "source": "鉅亨網-科技產業",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mUDFKX0ZZT1BEc2UxYzlCdE50V3NpOV9uMTNmTUdkVzByUlRQM2Z3MmRoUkVISFpRZHFWUEEtcTQ5TVVwLTgwcngtZU5VSUU?oc=5",
+        "published_date": "2026-12-27"
       },
       {
-        "title": "就業下滑美聯儲仍升息！2027美股可能走勢曝",
-        "summary": "隨AI基礎設施回報引發質疑，搭配就業下滑與聯準會升息，增添美股走勢變數。",
-        "source": "Yahoo奇摩股市-國際財經",
-        "link": "https://tw.news.yahoo.com/%E5%B0%B1%E6%A5%AD%E4%B8%8B%E6%BB%91%E7%BE%8E%E8%81%AF%E5%84%B2%E4%BB%8D%E5%8D%87%E6%81%AF-2027%E7%BE%8E%E8%82%A1%E5%8F%AF%E8%83%BD%E8%B5%B0%E5%8B%A2%E6%9B%9D-112933625.html",
-        "published_date": "2026-12-26"
+        "title": "美股市場面臨AI技術限制、烏克蘭戰後影響及出口管制加劇的挑戰 - 鉅亨網",
+        "summary": "美股市場正全面面臨AI技術限制、區域衝突後續影響以及出口管制加劇等多重挑戰。",
+        "source": "鉅亨網-科技產業",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9LeHZpcGl4ZDVBVXFuc05xRWxST2xVRVFtdEFkeEc5dFJOVzFPN2ZCZk1sRHF1bG5BME5yemowMXE0TXdILU96ZmFPbXROZHM?oc=5",
+        "published_date": "2026-12-27"
       },
       {
-        "title": "拒絕稀土，美國又一國家實驗室研發出無磁體無電刷電機| 汽車 - 鉅亨號",
-        "summary": "美國國家實驗室成功研發出無磁體、無電刷的創新電機，積極擺脫稀土依賴。",
-        "source": "鉅亨網-美股個股",
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBVQjF6N0VTUFlrOXBubU9RLWZZZ1Q0MFRTdXJvbWpSb2ZERTMza2EtZjRLZDV3emMyZDctUVhGN0RIZUpLSkx4NQ?oc=5",
-        "published_date": "2026-12-26"
+        "title": "美股面臨地緣政治與科技競爭挑戰 投資者需謹慎應對 - 鉅亨網",
+        "summary": "美股面臨地緣政治與科技競爭的雙重挑戰，建議投資者在操作上保持謹慎應對。",
+        "source": "鉅亨網-科技產業",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXMmpEQURXNEw1UjMwNXR3elV4czBHeGY0bHJWWWNtQ0thZWdLT3hmOHV5TEhHMlA2bWJzYTlfZGpvWk5MajhhcHlEa2FOQlQxVVdJ?oc=5",
+        "published_date": "2026-12-27"
       }
     ]
   },
   "macro": [
     {
-      "title": "聯準會2027年FOMC重組，四位鷹派成員失去投票權 - 鉅亨網",
-      "summary": "聯準會2027年FOMC將迎來重組，共有四位鷹派成員將失去投票權。",
+      "title": "本週操盤筆記：美國聯準會公布紀要與亞洲經濟數據 - 鉅亨網",
+      "summary": "本週需關注美國聯準會將公布的會議紀要以及各項重要亞洲經濟數據表現。",
       "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qcGhuc01CUnY5NnEtRXBIcm1ZSEdTcDVYbUthQmw2VTcxS2o5Rm83NjdGaDdmSnd1SklIamtjUF82cFVHTFRkeW1vc0t3ZXVHZ01r?oc=5",
-      "published_date": "2026-12-26"
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IczdPWndUMF9FRFVoajRCbkdvMXcycC12aTA5NDV5S1FvOGVrb2NFeE54Y2FmeTdnNGxfZk9UWGd6MHZsTktKeFNpZzV5SFU?oc=5",
+      "published_date": "2026-12-27"
     },
     {
-      "title": "加納央行行長：計劃2027年建立虛擬資產服務提供商許可與監管體系 - 鉅亨網",
-      "summary": "加納央行行長計畫於2027年建立虛擬資產服務提供商的許可與監管體系。",
+      "title": "頭條新聞 - 鉅亨網",
+      "summary": "掌握今日市場最新頭條動態與宏觀經濟風向。",
       "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sQTAyOVBJNFY2amdJc21Sa2s2QVlJZFFfaHlTRXZkOHNqa3liZ28zaGhPUG1NWW9HNnoxU2ZGZXpmTy15THByZXVuc2x5WkU4eGc0?oc=5",
-      "published_date": "2026-12-26"
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Pa0NhSGxQRGtKMHZtdXRndUtFMmwtNmNKc1YwRGc2V3lPYW5rVmc4ZTFkRzVFZmd3VkxkcXoyNkMxT3ZESE5HRUpqY3JiNjN0RElB?oc=5",
+      "published_date": "2026-12-27"
     },
     {
-      "title": "美股市場動態：半導體需求上升、記憶體價格暴跌，聯準會利率政策成焦點 - 鉅亨網",
-      "summary": "美股動態關注半導體需求與記憶體價格暴跌，聯準會利率政策成市場焦點。",
+      "title": "韓國央行公佈2027年政策路線圖：首次提及AI網絡攻擊風險，5月以來首次不再提及升息 - 鉅亨網",
+      "summary": "韓國央行公布2027年政策路線圖，首次將AI網路攻擊列入風險，且5月以來首度未提及升息。",
       "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NbXNKZDNlT1FaRzBmSkM3U0dFajBKcEdUQ0V4Y3JjX3ppenhqWTZoV1BmcHVMV1JJbjFIaVhMNWN5TThZUnVtNGk0QjkyNUE1cllR?oc=5",
-      "published_date": "2026-12-26"
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8ybm1XbFFZbDlOTU9pbDFEeF9wRTFaOUgtM0pKNWc2NlE5aklKNGlReHgtTUkwRkRQeFFXZm9IWGhlcnhqdWtTWjdTQ0lSaHc?oc=5",
+      "published_date": "2026-12-27"
     },
     {
-      "title": "泰國前財政部長：Tether、Circle已與泰國央行及SEC討論穩定幣監管 - 鉅亨網",
-      "summary": "泰國前財政部長指出穩定幣發行商已與當地央行及SEC展開監管討論。",
+      "title": "韓國央行公布明年政策路線圖，首次提及「AI網路攻擊」風險 - 鉅亨網",
+      "summary": "韓國央行發布政策路線圖，市場首度高度關注「AI網路攻擊」對金融系統的潛在風險。",
       "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBackJvRXVpOFFNcGVQT0hiU245LTY0bkJyYkowcFhIckExcUJQdUc4aHdETlpMN09YQzVabGNHdUY5TWsyT3J2M0F4YlJ1bnFadFJN?oc=5",
-      "published_date": "2026-12-26"
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvOHkwVGdDNTEyNS1LdDdVazZfZkJvdDNOaGRQNlUtWEdOZk1xNWlUT2x3d0dKd2YweFZ0SE53RlAweG5ESkZka3AzYkE4VEU?oc=5",
+      "published_date": "2026-12-27"
     },
     {
-      "title": "美股市場動態：中美半導體競爭加劇與聯準會政策分歧加深 - 鉅亨網",
-      "summary": "中美半導體競爭持續加劇，伴隨聯準會政策分歧擴大牽動市場神經。",
+      "title": "Solana聯創發布2027年五大預測：聯準會不會轉向，量子計算及核聚變仍難取得突破 - 鉅亨網",
+      "summary": "Solana聯創預測2027年聯準會政策將維持現狀，且量子計算與核聚變短期內難獲重大突破。",
       "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qR0JIREIySlVrZ25jdFpWeVN1SUZtNWtLRlo1MW9wbGJOdjctaGxSRE1fQy1YRlFCS0ZqNnZmV1hxVnIxRDB2S0RtdVpGWTZ1bkxV?oc=5",
-      "published_date": "2026-12-26"
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85d2FocGVheTRic1RFQ3FiOUFSc2JMWVNSWW1hblJDYTZ2LVNFTklvRW5KVE94QV8tYmxXWXlNdm42c1NrT1h0QVN0QUVVOUgtMWx3?oc=5",
+      "published_date": "2026-12-27"
     },
     {
-      "title": "幣安已向不丹GMC央行提交監管批准申請，1月1日起服務將由Binance Asia Pte. Ltd. 提供 - 鉅亨網",
-      "summary": "幣安已向不丹GMC央行提交監管批准申請，預計元旦起調整當地服務提供主體。",
+      "title": "AI投資若急凍將如何衝擊美國經濟？德銀估：GDP成長恐剩1%、Fed降息空間擴大 - 鉅亨網",
+      "summary": "德銀評估若AI投資急凍，美國經濟GDP成長恐降至1%，並將大幅擴大聯準會的降息空間。",
       "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8xQXMyRVpZY2lnamZWWW5ydWxfNy1WOFRFaW5wekhIOUI3ME9pQWdVUnFDbFJWdWdSNnQ3eS1lX0ROUHdCMlNYLVR6ZEltb0pjR0dj?oc=5",
-      "published_date": "2026-12-26"
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1rTFVXXzdyVWI0bHNuajNnRTlkZVBCMU05dUhOaHpWUEIwbFVhSXdtYmEzYWVqNUwzM0p6SmpuR3hISTFKcmNOc3JkdGJ2SlE?oc=5",
+      "published_date": "2026-12-27"
     },
     {
-      "title": "外資2027年展望！通膨壓力未退、美股多空分歧 AI資本支出飆至9250億美元 - 鉅亨網",
-      "summary": "外資預期2027年通膨未退、美股多空分歧，但AI資本支出預估將飆至9250億美元。",
+      "title": "半導體，成為全球通膨的新推手| 宏觀 - 鉅亨號",
+      "summary": "半導體產業鏈成本上升，逐漸成為推升全球通膨的新潛在推手。",
       "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBPZGdISVRReERtRjY2U3BFSXVmVWU1aVh1UXMxbWN6RGVkQjdjazZDSG5HNzR4VUw4d194ZVh6VTdDeXdiNHQ2Q2dtdG9fa2c?oc=5",
-      "published_date": "2026-12-26"
-    },
-    {
-      "title": "華爾街投行：黃金在年末暴跌後，2027年有望回升| 宏觀 - 鉅亨號",
-      "summary": "華爾街投行看好黃金在經歷年末暴跌後，有望在2027年迎來回升行情。",
-      "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE92UmZpSktINUU1aUNhT2pzMWtsUXV6ZmVCWmF2WmI5b1VxVXlqU21CTWZyaC1yUE5mblRyTHdEQXZTQkl5THo2Vg?oc=5",
-      "published_date": "2026-12-26"
-    },
-    {
-      "title": "外資這周吵翻了：同一個美股，一家看漲兩成一家下調| 宏觀 - 鉅亨號",
-      "summary": "外資對美股後市看法分歧，同一市場出現目標價看漲兩成與調降的兩極聲音。",
-      "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ZbHYwa0pFaU9uMnZ4T0Ria25MWkhySG1jRzZybG9iVFBLZnJGaVlYQ19nemFuU0tEYTcxem45bFZ0SDZQY0FkeQ?oc=5",
-      "published_date": "2026-12-26"
-    },
-    {
-      "title": "美國出口管制法案引發市場擔憂，科技股波動與供應鏈風險加劇 - 鉅亨網",
-      "summary": "美國出口管制法案正式牽動市場擔憂，加劇科技股波動及供應鏈風險。",
-      "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBud0dMd194MnBOM29GMjV0UGt5d0VrSlZUN2wwV2xsTkU1TWNOcTJxSlNDblN5bkEzNXVJSjNMSDlva2MtamNkbHJ4TFFFNWM?oc=5",
-      "published_date": "2026-12-26"
-    },
-    {
-      "title": "美股動態：半導體市場重組、記憶體價格暴跌及利率政策分歧引發關注 - 鉅亨網",
-      "summary": "半導體市場面臨重組與記憶體價格暴跌，利率政策分歧持續引發投資人關注。",
-      "source": "鉅亨網-總經",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xejRJM3ZNbG9Ob0dWZ2tSODEwOTZYU2kzUE9ZWWMzMGQ2ci1Vc0hqeWxVazhKZjljcGI0WV83cFg0dzJTR0hqX2dfVm9SamRJbTdB?oc=5",
-      "published_date": "2026-12-26"
-    },
-    {
-      "title": "先不要買台積電？分析師爆散戶最大痛苦 年末變盤警告",
-      "summary": "分析師提醒散戶注意年末變盤與痛苦期，操作台積電等權值股需有耐心。",
-      "source": "Yahoo奇摩股市-研究報告",
-      "link": "https://tw.stock.yahoo.com/news/%E5%85%88%E4%B8%8D%E8%A6%81%E8%B2%B7%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E5%88%86%E6%9E%90%E5%B8%AB%E7%88%86%E6%95%A3%E6%88%B6%E6%9C%80%E5%A4%A7%E7%97%9B%E8%8B%A6-%E5%B9%B4%E6%9C%AB%E8%AE%8A%E7%9B%A4%E8%AD%A6%E5%91%8A-064752945.html",
-      "published_date": "2026-12-26"
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1XRUpRSEhFVmNST0pwVmE5YjlCVlYySGpZeFQ5N29qeUd3WjU5X3I2OVc3cG1fbW8xUUlmNl9GUGxxM3FBazhhVQ?oc=5",
+      "published_date": "2026-12-27"
     }
   ],
   "ai": [
     {
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "summary": "探討2026年AI研究員因擔憂發展超越安全而出現的「pace-quitting」辭職潮。",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summary": "北韓駭客組織據傳透過AI技術與社群工程手段，發動大規模的加密貨幣攻擊。",
       "source": "TechCrunch-AI",
-      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "published_date": "2026-12-26"
+      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "published_date": "2026-12-27"
     },
     {
-      "title": "AI 巨頭拚誰更聰明，他們卻教 AI「聽人說話」！為何近 6,000 家企業找上門？ - 未來商務",
-      "summary": "解析AI大模型不只拚聰明，更專注於「聽人說話」的語音應用如何吸引近六千家企業。",
-      "source": "數位時代",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvMk9uOE1iR0ZiaVFkVnZwdE1kZU5nN0lteXZVVC1CTTd1Q2NCWEhKWG92emRZZ0E3OUptQzREaEtwMFFvN0E4NU5RWjhWb05GQi1sZQ?oc=5",
-      "published_date": "2026-12-26"
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summary": "研究指出，當使用者持續反駁時，AI聊天機器人往往會放棄原本正確且安全的醫療建議。",
+      "source": "TechCrunch-AI",
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "published_date": "2026-12-27"
+    },
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "Google DeepMind 宣佈為 Gemini 模型導入專門的密碼分析安全防護機制。",
+      "source": "Google DeepMind 官方部落格",
+      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "published_date": "2026-12-27"
     }
   ],
   "startup": [
     {
-      "title": "白天上班、下班做App，還衝上App Store教育榜第3名！從開發到維運，我如何一人靠AI搞定？ - 數位時代",
-      "summary": "分享上班族如何利用AI工具從零到有獨立開發App，並成功衝上App Store教育榜前三名。",
+      "title": "九宮格目標設定怎麼做？搭配原子習慣 4 法則、3 天微實驗，把年度計畫變行動 - 未來商務",
+      "summary": "透過九宮格目標設定與微實驗，將年度計畫有效轉化為具體的實際行動。",
       "source": "數位時代",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdG5lUERvWHgzdy1IcXhxcUw5djRCSUVySmdDbXk1N1ZNVVFFcFF4d1BPQUxXeFJXdEg1RWoxc01aQjhjNmFqQ2lwWGtsQm9Qc09QZDZ2RVRhWVJxLWRQUlJMVjJzOUNIbm52cWEzcFRXRFRrb2M3bUQwSlhoUmI2ZldSaVpWNS1Najg1c2RCUDhrN0REN0FZUGZDOA?oc=5",
-      "published_date": "2026-12-26"
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54YU1YVE82S0FmUDIwNV9XSUYzQXRLMGk3VHNvREdrVlk3bnlxVXFCbERjVHFLSVJLWl9VSklWeXV1X3J2SlViUjRMTUhyNUxkSzRkeQ?oc=5",
+      "published_date": "2026-12-27"
+    },
+    {
+      "title": "同業搶開超市，愛買卻忙著幫客人煮菜！代客料理光收服務費，如何一年破千萬？ - 未來商務",
+      "summary": "愛買透過代客料理服務成功創造差異化，單靠服務費年營收即突破千萬。",
+      "source": "數位時代",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zMDJna19pRXFuYzVWLXlGd192N1pacldOYVFaVkJrT1Q5YXNFVHhIUlFtbER0bkdZSG9xVWdsOURnaldiaUtTazNHNWxlQk9nQ3RmQQ?oc=5",
+      "published_date": "2026-12-27"
     }
   ],
-  "closing_note": "祝你有個美好的一天，投資理財記得設好停損停利！"
+  "closing_note": "穩健布局，掌握趨勢！"
 }
